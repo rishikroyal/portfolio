@@ -67,7 +67,6 @@
   </script>
 
   <style>
-    /* Semantic Design Tokens (Light & High-Contrast Dark Mode) */
     :root {
       --font-display: 'Syne', sans-serif;
       --font-editorial: 'Newsreader', Georgia, serif;
@@ -139,7 +138,6 @@
       transform: none !important;
     }
 
-    /* Sculptural Architectural Display Typography (Syne) */
     h1,
     h2,
     .font-display,
@@ -168,7 +166,6 @@
       line-height: 1.08;
     }
 
-    /* Authoritative Editorial Serif Prose (Newsreader) */
     .hero-lead,
     .editorial-quote,
     .font-serif {
@@ -182,7 +179,6 @@
       font-weight: 500;
     }
 
-    /* Technical Monospace with Tabular Numerals (IBM Plex Mono) */
     code,
     pre,
     kbd,
@@ -216,7 +212,6 @@
       border-right: 1px solid var(--border-hairline);
     }
 
-    /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -235,7 +230,6 @@
       background: var(--ink-primary);
     }
 
-    /* Guaranteed Visible Sections */
     .reveal-section {
       display: block !important;
       opacity: 1 !important;
@@ -243,7 +237,6 @@
       transform: none !important;
     }
 
-    /* Spotlight Hover Card Effect */
     .spotlight-card {
       position: relative;
       background: var(--bg-surface);
@@ -267,7 +260,6 @@
       opacity: 1;
     }
 
-    /* Dark Mode Overrides for Fixed Contrast Elements */
     [data-theme="dark"] .bg-ink {
       background-color: #F4F4F5 !important;
       color: #09090B !important;
@@ -309,7 +301,6 @@
       border-color: rgba(59, 130, 246, 0.32) !important;
     }
 
-    /* Animated Packet Flow on SVG Architecture Wires */
     @keyframes dashFlow {
       to {
         stroke-dashoffset: -24;
@@ -321,7 +312,6 @@
       animation: dashFlow 0.9s linear infinite;
     }
 
-    /* Drawer Slide Transition */
     #inspector-backdrop {
       transition: opacity 0.25s ease;
     }
@@ -330,7 +320,6 @@
       transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    /* Pulse dot for availability */
     @keyframes subtlePulse {
 
       0%,
@@ -349,7 +338,6 @@
       animation: subtlePulse 2.8s infinite ease-in-out;
     }
 
-    /* Explicit Bujji Drawer Visibility State */
     #bujji-drawer {
       display: none;
     }
@@ -359,7 +347,6 @@
       flex-direction: column;
     }
 
-    /* Native Embedded Mermaid Diagram Container & Theme Polish */
     .mermaid-diagram-wrap {
       width: 100%;
       display: flex;
@@ -466,7 +453,7 @@
 
 <body class="bg-paper text-ink antialiased selection:bg-ink selection:text-paper">
 
-  <!-- Inert Mermaid Source (Stored safely outside JS string literals to prevent HTML/JS parser breakage) -->
+  <!-- Inert Mermaid Source -->
   <script type="text/plain" id="dataguard-mermaid-source">flowchart TD
 
 subgraph group_experience["Web experience"]
@@ -588,6 +575,8 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
               class="nav-pill px-2.5 py-1.5 rounded-md hover:text-ink transition-colors">Work</a></li>
           <li><a href="#experience" data-nav="experience"
               class="nav-pill px-2.5 py-1.5 rounded-md hover:text-ink transition-colors">Experience</a></li>
+          <li><a href="#progress-log" data-nav="progress-log"
+              class="nav-pill px-2.5 py-1.5 rounded-md hover:text-ink transition-colors">Progress</a></li>
           <li><a href="#skills" data-nav="skills"
               class="nav-pill px-2.5 py-1.5 rounded-md hover:text-ink transition-colors">Skills</a></li>
           <li><a href="#about" data-nav="about"
@@ -622,10 +611,9 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
     </nav>
   </header>
 
-  <!-- Hero Section (Clean Architectural Canvas) -->
+  <!-- Hero Section -->
   <section id="top" class="relative hairline-b bg-paper">
     <div class="relative z-10 max-w-6xl mx-auto px-6 sm:px-10 pt-10 sm:pt-14 pb-14 sm:pb-16">
-      <!-- Top Metadata Strip -->
       <div class="flex flex-wrap items-center justify-between gap-4 pb-8 mb-8 hairline-b font-mono text-xs text-muted">
         <div class="flex items-center gap-2.5">
           <span class="w-2 h-2 rounded-full bg-emerald-600 status-pulse"></span>
@@ -639,9 +627,7 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         </div>
       </div>
 
-      <!-- Main Hero Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-        <!-- Left Typography Column -->
         <div class="lg:col-span-7">
           <h1 class="font-display text-5xl sm:text-7xl lg:text-[5rem] font-extrabold text-ink">
             Rishik Royal
@@ -654,7 +640,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             11 months as an AI Developer at PINGBIX. Based in India and open to engineering roles.
           </p>
 
-          <!-- Primary & Secondary Action Bar -->
           <div class="mt-8 flex flex-wrap items-center gap-3">
             <a href="mailto:rishikroyalupparapalli@gmail.com"
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-ink hover:bg-zinc-800 text-white font-medium text-sm transition-colors">
@@ -687,7 +672,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           </div>
         </div>
 
-        <!-- Right Portrait Column -->
         <div class="lg:col-span-5 flex lg:justify-end">
           <figure class="w-full max-w-[270px] bg-card p-3 rounded-lg border border-rule shadow-sm">
             <div class="aspect-[4/4.7] w-full overflow-hidden rounded bg-surface relative">
@@ -736,7 +720,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           </div>
         </div>
 
-        <!-- View A: Interactive System Topology -->
         <div id="wb-view-topology" class="p-4 sm:p-6">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
             <p class="text-xs sm:text-sm text-body">
@@ -746,19 +729,15 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             <span class="font-mono text-[11px] text-muted">5-STAGE PIPELINE</span>
           </div>
 
-          <!-- Interactive SVG Pipeline Diagram -->
           <div class="overflow-x-auto pb-2">
             <svg viewBox="0 0 880 120" class="w-full min-w-[680px] h-auto select-none" role="img"
               aria-label="System Architecture Topology">
               <line x1="150" y1="60" x2="205" y2="60" stroke="#A1A1AA" stroke-width="1.5" />
               <line x1="150" y1="60" x2="205" y2="60" stroke="#3B82F6" stroke-width="2" class="wire-flow" />
-
               <line x1="335" y1="60" x2="390" y2="60" stroke="#A1A1AA" stroke-width="1.5" />
               <line x1="335" y1="60" x2="390" y2="60" stroke="#3B82F6" stroke-width="2" class="wire-flow" />
-
               <line x1="520" y1="60" x2="575" y2="60" stroke="#A1A1AA" stroke-width="1.5" />
               <line x1="520" y1="60" x2="575" y2="60" stroke="#3B82F6" stroke-width="2" class="wire-flow" />
-
               <line x1="705" y1="60" x2="755" y2="60" stroke="#A1A1AA" stroke-width="1.5" />
               <line x1="705" y1="60" x2="755" y2="60" stroke="#3B82F6" stroke-width="2" class="wire-flow" />
 
@@ -819,7 +798,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             </svg>
           </div>
 
-          <!-- Node Telemetry Detail Strip -->
           <div id="topo-detail"
             class="mt-3 p-3.5 rounded-md bg-surface border border-rule flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
@@ -835,7 +813,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           </div>
         </div>
 
-        <!-- View B: API Contract & Schema Preview -->
         <div id="wb-view-playground" class="hidden p-4 sm:p-6">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
             <div class="lg:col-span-5 space-y-3">
@@ -883,7 +860,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
     <!-- 01. Selected Work -->
     <section id="work" class="py-16 sm:py-24 hairline-b reveal-section">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
-        <!-- Left Section Header & Role Matcher -->
         <div class="lg:col-span-3">
           <div class="lg:sticky lg:top-24">
             <span class="font-mono text-xs uppercase tracking-widest text-muted">01 / Index</span>
@@ -893,7 +869,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
               preview sample inputs.
             </p>
 
-            <!-- Recruiter Role Matcher -->
             <div class="mt-6 pt-5 hairline-t">
               <span class="font-mono text-[11px] uppercase tracking-wider text-muted block mb-2.5">Filter by Role
                 Focus</span>
@@ -917,7 +892,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
               </div>
             </div>
 
-            <!-- Active Skill Filter Indicator -->
             <div id="active-filter-banner" class="hidden mt-4 p-3 rounded-md bg-accentTint border border-blue-200">
               <div class="flex items-center justify-between gap-2">
                 <span class="font-mono text-xs text-accent font-medium" id="active-filter-label">Skill: Python</span>
@@ -930,12 +904,8 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           </div>
         </div>
 
-        <!-- Right Projects Column -->
         <div class="lg:col-span-9 space-y-10">
-          <!-- Flagship Projects Container -->
           <div id="flagship-list" class="space-y-6"></div>
-
-          <!-- Secondary Projects Grid -->
           <div id="secondary-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2"></div>
         </div>
       </div>
@@ -970,7 +940,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
                 <li>Investigated system issues in LLM workflows and production API environments.</li>
               </ul>
 
-              <!-- Interactive Webhook & API Reliability Pattern Demo -->
               <div class="mt-6 pt-5 hairline-t">
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span class="font-mono text-xs font-semibold text-ink">Idempotent Webhook Retry Pattern</span>
@@ -993,7 +962,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
                 </div>
               </div>
 
-              <!-- Clickable Engineering Tags -->
               <div class="mt-6 pt-5 hairline-t flex flex-wrap items-center gap-2">
                 <span class="font-mono text-xs text-muted mr-1">Filter work by skill:</span>
                 <button type="button" data-skill-filter="Python"
@@ -1023,11 +991,132 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       </div>
     </section>
 
-    <!-- 03. Skills Matrix -->
+    <!-- 03. Live GitHub Engineering Progress Tracker -->
+    <section id="progress-log" class="py-16 sm:py-24 hairline-b reveal-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+        <div class="lg:col-span-3">
+          <div class="lg:sticky lg:top-24">
+            <span class="font-mono text-xs uppercase tracking-widest text-muted">03 / Proof of Work</span>
+            <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold text-ink">28-Day Sprint</h2>
+            <p class="mt-3 text-sm text-body leading-relaxed">
+              Live daily engineering log synced automatically from GitHub commits for DSA &amp; System Design.
+            </p>
+
+            <div class="mt-6 pt-5 hairline-t space-y-2.5">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-muted block">Filter Sprint Week</span>
+              <div class="flex flex-wrap lg:flex-col gap-1.5" id="sprint-week-filters">
+                <button type="button" data-sprint-week="all"
+                  class="sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-ink text-white transition-colors cursor-pointer">
+                  All 28 Days
+                </button>
+                <button type="button" data-sprint-week="Week 1"
+                  class="sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-card text-body border border-rule hover:border-ink hover:text-ink transition-colors cursor-pointer">
+                  Week 1 · Foundations
+                </button>
+                <button type="button" data-sprint-week="Week 2"
+                  class="sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-card text-body border border-rule hover:border-ink hover:text-ink transition-colors cursor-pointer">
+                  Week 2 · Trees &amp; Data
+                </button>
+                <button type="button" data-sprint-week="Week 3"
+                  class="sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-card text-body border border-rule hover:border-ink hover:text-ink transition-colors cursor-pointer">
+                  Week 3 · DP &amp; Scaling
+                </button>
+                <button type="button" data-sprint-week="Week 4"
+                  class="sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-card text-body border border-rule hover:border-ink hover:text-ink transition-colors cursor-pointer">
+                  Week 4 · Mocks &amp; HLD
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 hairline-t">
+              <a href="https://github.com/rishikroyal/progress" target="_blank" rel="noopener"
+                class="inline-flex items-center gap-1.5 font-mono text-xs font-medium text-accent hover:text-accentHover underline underline-offset-4">
+                <span>rishikroyal/progress</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-9 space-y-6">
+          <!-- Live Telemetry Header Card -->
+          <div class="bg-card rounded-lg border border-rule p-5 sm:p-6 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 hairline-b">
+              <div class="flex items-center gap-2.5">
+                <span id="gh-sync-dot" class="w-2 h-2 rounded-full bg-amber-500 status-pulse"></span>
+                <span class="font-mono text-xs font-semibold text-ink uppercase tracking-wider" id="gh-sync-status">
+                  Syncing with github.com/rishikroyal/progress...
+                </span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-[11px] text-muted" id="gh-last-commit">Checking latest push...</span>
+                <button type="button" id="gh-refresh-btn"
+                  class="px-2.5 py-1 rounded bg-surface hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-ink transition-colors cursor-pointer"
+                  title="Force refresh from GitHub API">
+                  Sync ↻
+                </button>
+              </div>
+            </div>
+
+            <!-- KPI Metrics -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+              <div class="p-3 rounded-md bg-surface border border-rule">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-muted block">Days Verified</span>
+                <span class="font-display text-2xl font-bold text-ink mt-1 block" id="kpi-days-done">0 / 28</span>
+              </div>
+              <div class="p-3 rounded-md bg-surface border border-rule">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-muted block">Completion</span>
+                <span class="font-display text-2xl font-bold text-accent mt-1 block" id="kpi-completion-pct">0%</span>
+              </div>
+              <div class="p-3 rounded-md bg-surface border border-rule">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-muted block">DSA Solved</span>
+                <span class="font-display text-2xl font-bold text-ink mt-1 block" id="kpi-dsa-count">0</span>
+              </div>
+              <div class="p-3 rounded-md bg-surface border border-rule">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-muted block">Recent Pushes</span>
+                <span class="font-display text-2xl font-bold text-emerald-600 mt-1 block" id="kpi-commit-count">0</span>
+              </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="mt-4">
+              <div class="w-full h-2 rounded-full bg-surface border border-rule overflow-hidden">
+                <div id="sprint-progress-bar" class="h-full bg-accent transition-all duration-500" style="width: 0%;">
+                </div>
+              </div>
+            </div>
+
+            <!-- Latest GitHub Commits Feed -->
+            <div class="mt-5 pt-4 hairline-t">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-muted block mb-2.5">Latest Verified
+                Commits</span>
+              <div id="gh-commits-feed" class="space-y-1.5 font-mono text-xs">
+                <div class="text-muted">Fetching commit history from GitHub...</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 28-Day Interactive Curriculum & Proof Matrix -->
+          <div class="bg-card rounded-lg border border-rule shadow-sm overflow-hidden">
+            <div class="px-5 py-3.5 bg-surface/80 hairline-b flex flex-wrap items-center justify-between gap-2">
+              <span class="font-mono text-xs font-semibold text-ink uppercase tracking-wider">Daily DSA &amp; System
+                Design Log</span>
+              <span class="font-mono text-[11px] text-muted">Auto-verified when pushed to <code
+                  class="text-ink">week-XX/day-YY</code></span>
+            </div>
+            <div id="sprint-days-list" class="divide-y divide-rule max-h-[540px] overflow-y-auto">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Skills Matrix -->
     <section id="skills" class="py-16 sm:py-24 hairline-b reveal-section">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         <div class="lg:col-span-3">
-          <span class="font-mono text-xs uppercase tracking-widest text-muted">03 / Stack</span>
+          <span class="font-mono text-xs uppercase tracking-widest text-muted">04 / Stack</span>
           <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold text-ink">Skills</h2>
           <p class="mt-3 text-sm text-body leading-relaxed">
             Click any skill pill to highlight matching systems in Selected Work.
@@ -1036,16 +1125,15 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
 
         <div class="lg:col-span-9 bg-card rounded-lg border border-rule divide-y divide-rule shadow-sm"
           id="skills-matrix">
-          <!-- Populated dynamically via JS -->
         </div>
       </div>
     </section>
 
-    <!-- 04. About -->
+    <!-- 05. About -->
     <section id="about" class="py-16 sm:py-24 hairline-b reveal-section">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         <div class="lg:col-span-3">
-          <span class="font-mono text-xs uppercase tracking-widest text-muted">04 / Philosophy</span>
+          <span class="font-mono text-xs uppercase tracking-widest text-muted">05 / Philosophy</span>
           <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold text-ink">About</h2>
         </div>
 
@@ -1069,11 +1157,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       </div>
     </section>
 
-    <!-- 05. Certifications -->
+    <!-- 06. Certifications -->
     <section id="certifications" class="py-16 sm:py-24 reveal-section">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         <div class="lg:col-span-3">
-          <span class="font-mono text-xs uppercase tracking-widest text-muted">05 / Credentials</span>
+          <span class="font-mono text-xs uppercase tracking-widest text-muted">06 / Credentials</span>
           <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold text-ink">Certifications</h2>
         </div>
 
@@ -1161,7 +1249,7 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
     <div class="max-w-6xl mx-auto px-6 sm:px-10 py-16 sm:py-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
         <div class="lg:col-span-8">
-          <span class="font-mono text-xs uppercase tracking-widest text-muted">06 / Contact</span>
+          <span class="font-mono text-xs uppercase tracking-widest text-muted">07 / Contact</span>
           <h2 class="mt-2 font-display text-3xl sm:text-5xl font-bold text-ink">Get in touch</h2>
           <p class="mt-4 text-base sm:text-lg text-body max-w-xl">
             I'm open to AI engineer, GenAI, Python backend and software engineering roles.
@@ -1206,7 +1294,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       </div>
 
       <div id="inspector-body" class="p-6 overflow-y-auto flex-1 space-y-6">
-        <!-- Dynamically populated -->
       </div>
     </div>
   </div>
@@ -1222,7 +1309,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
 
   <div id="bujji-drawer" role="dialog" aria-label="Bujji, portfolio assistant"
     class="fixed right-5 bottom-[74px] w-[360px] max-w-[calc(100vw-40px)] max-h-[calc(100vh-100px)] bg-card text-ink border border-rule rounded-lg shadow-2xl z-50 overflow-hidden">
-    <!-- Header -->
     <div class="bujji-header-bar px-4 py-3 bg-ink text-white flex items-center justify-between">
       <div class="flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-blue-400"></span>
@@ -1235,27 +1321,25 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       </button>
     </div>
 
-    <!-- Message Log -->
     <div id="bujji-log" aria-live="polite" class="p-4 h-64 overflow-y-auto space-y-3 bg-paper text-sm">
       <div class="p-3 rounded-md bg-card border border-rule text-body leading-relaxed">
-        Hi, I'm Bujji, Rishik's portfolio assistant. Pick a topic below or ask about his stack, PINGBIX experience, or
-        projects.
+        Hi, I'm Bujji, Rishik's portfolio assistant. Pick a topic below or ask about his stack, PINGBIX experience,
+        28-day DSA/System Design sprint, or projects.
       </div>
     </div>
 
-    <!-- Quick Topic Chips -->
     <div class="px-3 py-2.5 bg-surface hairline-t flex flex-wrap gap-1.5">
       <button type="button" data-bujji-key="about"
         class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-ink transition-colors cursor-pointer">
         About Rishik
       </button>
-      <button type="button" data-bujji-key="education"
-        class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-ink transition-colors cursor-pointer">
-        Education
-      </button>
       <button type="button" data-bujji-key="experience"
         class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-ink transition-colors cursor-pointer">
         Experience
+      </button>
+      <button type="button" data-bujji-key="progress"
+        class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-ink transition-colors cursor-pointer">
+        28-Day Sprint
       </button>
       <button type="button" data-bujji-key="projects"
         class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-ink transition-colors cursor-pointer">
@@ -1267,9 +1351,8 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       </button>
     </div>
 
-    <!-- Free-text Question Input -->
     <form id="bujji-form" class="p-2.5 bg-card hairline-t flex items-center gap-2">
-      <input id="bujji-input" type="text" placeholder="Ask about FastAPI, RAG, PINGBIX..."
+      <input id="bujji-input" type="text" placeholder="Ask about FastAPI, RAG, Sprint..."
         class="flex-1 px-3 py-1.5 rounded bg-surface border border-rule text-xs text-ink placeholder:text-muted focus:outline-none focus:border-accent">
       <button type="submit"
         class="px-3 py-1.5 rounded bg-ink hover:bg-zinc-800 text-white font-mono text-xs font-medium transition-colors cursor-pointer">
@@ -1294,6 +1377,7 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             about: "Rishik is an AI engineer working on LLM applications, RAG pipelines, FastAPI backends and automation.",
             education: "B.Tech in Computer Science (AI), Parul University, 2022 to 2025.",
             experience: "AI Developer at PINGBIX, Aug 2025 to Jun 2026. He worked on Python APIs, webhooks and AI workflow integrations.",
+            progress: "Rishik is logging a 28-day DSA & System Design sprint in github.com/rishikroyal/progress — synced live in the Progress section on this page.",
             projects: "DataGuard AI, Synapse, SmartDesk AI, AI CSV Importer, an edge computer vision pipeline and a speech-to-text pipeline. See Selected work for details.",
             contact: "Email: rishikroyalupparapalli@gmail.com\nGitHub: github.com/rishikroyal"
           };
@@ -1326,7 +1410,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             }
           }
 
-          // Start closed cleanly
           setBujjiState(false);
 
           function appendBujjiMsg(text, isUser) {
@@ -1342,6 +1425,9 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
 
           function resolveBujjiQuery(raw) {
             const q = raw.toLowerCase();
+            if (q.includes('progress') || q.includes('sprint') || q.includes('dsa') || q.includes('system design') || q.includes('28')) {
+              return bujjiAnswers.progress;
+            }
             if (q.includes('educat') || q.includes('degree') || q.includes('college') || q.includes('university') || q.includes('parul')) {
               return bujjiAnswers.education;
             }
@@ -1366,7 +1452,7 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             if (q.includes('contact') || q.includes('email') || q.includes('hire') || q.includes('github') || q.includes('linkedin')) {
               return bujjiAnswers.contact;
             }
-            return bujjiAnswers.about + '\n\nAsk about Experience, Projects, Skills, Education, or Contact for specifics.';
+            return bujjiAnswers.about + '\n\nAsk about Experience, 28-Day Sprint, Projects, Skills, Education, or Contact for specifics.';
           }
 
           bujjiTrigger.addEventListener('click', (e) => {
@@ -1384,25 +1470,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
             });
           }
 
-          bujjiDrawer.addEventListener('click', (e) => {
-            e.stopPropagation();
-          });
-
-          document.addEventListener('click', () => {
-            if (isBujjiOpen) {
-              setBujjiState(false);
-            }
-          });
-
+          bujjiDrawer.addEventListener('click', (e) => e.stopPropagation());
+          document.addEventListener('click', () => { if (isBujjiOpen) setBujjiState(false); });
           document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && isBujjiOpen) {
-              setBujjiState(false);
-              bujjiTrigger.focus();
-            }
-            if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-              e.preventDefault();
-              setBujjiState(!isBujjiOpen);
-            }
+            if (e.key === 'Escape' && isBujjiOpen) { setBujjiState(false); bujjiTrigger.focus(); }
+            if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); setBujjiState(!isBujjiOpen); }
           });
 
           bujjiDrawer.querySelectorAll('[data-bujji-key]').forEach(btn => {
@@ -1432,9 +1504,6 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
     // MAIN PORTFOLIO APPLICATION
     // ==========================================
     (() => {
-      // ==========================================
-      // 0. DARK / LIGHT THEME ENGINE
-      // ==========================================
       const themeToggleBtn = document.getElementById('theme-toggle');
       const sunIcon = document.getElementById('theme-icon-sun');
       const moonIcon = document.getElementById('theme-icon-moon');
@@ -1458,32 +1527,23 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           if (themeLabel) themeLabel.textContent = 'Dark';
           if (themeColorMeta) themeColorMeta.setAttribute('content', '#FAFAFA');
         }
-        if (themeToggleBtn) {
-          themeToggleBtn.setAttribute('aria-pressed', String(isDark));
-        }
+        if (themeToggleBtn) themeToggleBtn.setAttribute('aria-pressed', String(isDark));
         if (persist) {
-          try {
-            localStorage.setItem('rishik_theme', isDark ? 'dark' : 'light');
-          } catch (e) { }
+          try { localStorage.setItem('rishik_theme', isDark ? 'dark' : 'light'); } catch (e) { }
         }
         if (typeof window.__rerenderMermaidDiagrams === 'function') {
           window.__rerenderMermaidDiagrams();
         }
       }
 
-      const initialDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      applyTheme(initialDark, false);
-
+      applyTheme(document.documentElement.getAttribute('data-theme') === 'dark', false);
       if (themeToggleBtn) {
         themeToggleBtn.addEventListener('click', () => {
-          const currentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
-          applyTheme(!currentlyDark, true);
+          applyTheme(document.documentElement.getAttribute('data-theme') !== 'dark', true);
         });
       }
 
-      // ==========================================
-      // 1. EMBEDDED MERMAID DIAGRAM & FALLBACK RENDERER
-      // ==========================================
+      // Mermaid Renderer
       const DATAGUARD_FALLBACK_MODULES = [
         {
           group: 'Web Experience',
@@ -1535,71 +1595,30 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       ];
 
       function renderDataGuardFallback(container) {
-        container.innerHTML = `
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            ${DATAGUARD_FALLBACK_MODULES.map(grp => `
-              <div class="p-3 rounded-md border border-rule bg-card space-y-2">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-wider text-muted">${grp.group}</div>
-                <div class="flex flex-col gap-1.5">
-                  ${grp.items.map(item => `
-                    <a href="${item.url}" target="_blank" rel="noopener"
-                      class="px-2.5 py-1.5 rounded border text-left font-mono text-[11px] font-medium hover:underline flex items-center justify-between gap-2 ${grp.color}">
-                      <span>${item.name}</span>
-                      <span>↗</span>
-                    </a>
-                  `).join('')}
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        `;
+        container.innerHTML = `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">${DATAGUARD_FALLBACK_MODULES.map(grp => `<div class="p-3 rounded-md border border-rule bg-card space-y-2"><div class="font-mono text-[10px] font-semibold uppercase tracking-wider text-muted">${grp.group}</div><div class="flex flex-col gap-1.5">${grp.items.map(item => `<a href="${item.url}" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded border text-left font-mono text-[11px] font-medium hover:underline flex items-center justify-between gap-2 ${grp.color}"><span>${item.name}</span><span>↗</span></a>`).join('')}</div></div>`).join('')}</div>`;
       }
 
       let mermaidRenderCounter = 0;
-
       function normalizeMermaidSvg(svgEl, mode = 'fit') {
         if (!svgEl) return;
         const vb = svgEl.getAttribute('viewBox');
-        let naturalWidth = 960;
-        let naturalHeight = 640;
-
+        let naturalWidth = 960, naturalHeight = 640;
         if (vb) {
           const parts = vb.trim().split(/[\s,]+/).map(Number);
-          if (parts.length === 4 && parts[2] > 0 && parts[3] > 0) {
-            naturalWidth = parts[2];
-            naturalHeight = parts[3];
-          }
+          if (parts.length === 4 && parts[2] > 0 && parts[3] > 0) { naturalWidth = parts[2]; naturalHeight = parts[3]; }
         } else {
-          const attrW = parseFloat(svgEl.getAttribute('width'));
-          const attrH = parseFloat(svgEl.getAttribute('height'));
-          if (attrW > 0 && attrH > 0) {
-            naturalWidth = attrW;
-            naturalHeight = attrH;
-            svgEl.setAttribute('viewBox', `0 0 ${naturalWidth} ${naturalHeight}`);
-          }
+          const attrW = parseFloat(svgEl.getAttribute('width')), attrH = parseFloat(svgEl.getAttribute('height'));
+          if (attrW > 0 && attrH > 0) { naturalWidth = attrW; naturalHeight = attrH; svgEl.setAttribute('viewBox', `0 0 ${naturalWidth} ${naturalHeight}`); }
         }
-
-        svgEl.removeAttribute('height');
-        svgEl.style.maxWidth = '';
-        svgEl.style.height = '';
-
+        svgEl.removeAttribute('height'); svgEl.style.maxWidth = ''; svgEl.style.height = '';
         const wrap = svgEl.closest('.mermaid-diagram-wrap');
         if (mode === 'fit') {
-          svgEl.removeAttribute('width');
-          svgEl.style.width = '100%';
-          if (wrap) {
-            wrap.classList.add('is-fit');
-            wrap.classList.remove('is-zoomed');
-          }
+          svgEl.removeAttribute('width'); svgEl.style.width = '100%';
+          if (wrap) { wrap.classList.add('is-fit'); wrap.classList.remove('is-zoomed'); }
         } else {
-          const scale = mode === '125' ? 1.25 : 1;
-          const targetWidth = Math.round(naturalWidth * scale);
-          svgEl.setAttribute('width', String(targetWidth));
-          svgEl.style.width = `${targetWidth}px`;
-          if (wrap) {
-            wrap.classList.remove('is-fit');
-            wrap.classList.add('is-zoomed');
-          }
+          const targetWidth = Math.round(naturalWidth * (mode === '125' ? 1.25 : 1));
+          svgEl.setAttribute('width', String(targetWidth)); svgEl.style.width = `${targetWidth}px`;
+          if (wrap) { wrap.classList.remove('is-fit'); wrap.classList.add('is-zoomed'); }
         }
       }
 
@@ -1608,65 +1627,20 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         const viewport = wrapperEl.querySelector('.mermaid-scroll-viewport');
         const canvas = wrapperEl.querySelector('[data-dg-mermaid-target]');
         const modeBtns = wrapperEl.querySelectorAll('[data-dg-view-mode]');
-
-        if (canvas && !canvas.dataset.viewMode) {
-          canvas.dataset.viewMode = 'fit';
-        }
-
+        if (canvas && !canvas.dataset.viewMode) canvas.dataset.viewMode = 'fit';
         modeBtns.forEach(btn => {
           btn.addEventListener('click', () => {
             const nextMode = btn.dataset.dgViewMode;
             if (!canvas) return;
             canvas.dataset.viewMode = nextMode;
-
             modeBtns.forEach(b => {
               const active = b.dataset.dgViewMode === nextMode;
-              b.className = active
-                ? 'px-2 py-0.5 bg-ink text-white font-semibold cursor-pointer'
-                : 'px-2 py-0.5 text-ink hover:bg-surface cursor-pointer';
+              b.className = active ? 'px-2 py-0.5 bg-ink text-white font-semibold cursor-pointer' : 'px-2 py-0.5 text-ink hover:bg-surface cursor-pointer';
             });
-
-            const svgEl = canvas.querySelector('svg');
-            normalizeMermaidSvg(svgEl, nextMode);
-            if (viewport) {
-              viewport.scrollTop = 0;
-              viewport.scrollLeft = 0;
-            }
+            normalizeMermaidSvg(canvas.querySelector('svg'), nextMode);
+            if (viewport) { viewport.scrollTop = 0; viewport.scrollLeft = 0; }
           });
         });
-
-        if (viewport && !viewport.dataset.panBound) {
-          viewport.dataset.panBound = 'true';
-          let isDown = false;
-          let startX = 0;
-          let startY = 0;
-          let scrollLeft = 0;
-          let scrollTop = 0;
-
-          viewport.addEventListener('mousedown', e => {
-            if (e.target.closest('a, button')) return;
-            isDown = true;
-            viewport.classList.add('is-panning');
-            startX = e.pageX - viewport.offsetLeft;
-            startY = e.pageY - viewport.offsetTop;
-            scrollLeft = viewport.scrollLeft;
-            scrollTop = viewport.scrollTop;
-          });
-
-          window.addEventListener('mouseup', () => {
-            isDown = false;
-            viewport.classList.remove('is-panning');
-          });
-
-          viewport.addEventListener('mousemove', e => {
-            if (!isDown) return;
-            e.preventDefault();
-            const x = e.pageX - viewport.offsetLeft;
-            const y = e.pageY - viewport.offsetTop;
-            viewport.scrollLeft = scrollLeft - (x - startX);
-            viewport.scrollTop = scrollTop - (y - startY);
-          });
-        }
       }
 
       async function renderDataGuardMermaidInto(container) {
@@ -1674,104 +1648,45 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         const sourceEl = document.getElementById('dataguard-mermaid-source');
         const graphDefinition = sourceEl ? sourceEl.textContent.trim() : '';
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-
-        if (!graphDefinition || typeof window.mermaid === 'undefined') {
-          renderDataGuardFallback(container);
-          return;
-        }
-
-        // Off-screen visible sandbox guarantees non-zero bounding boxes even inside hidden panels or animating drawers
+        if (!graphDefinition || typeof window.mermaid === 'undefined') { renderDataGuardFallback(container); return; }
         const sandbox = document.createElement('div');
         sandbox.style.cssText = 'position:fixed;left:-9999px;top:0;width:1100px;visibility:hidden;pointer-events:none;display:block;';
         document.body.appendChild(sandbox);
-
         try {
           window.mermaid.initialize({
-            startOnLoad: false,
-            securityLevel: 'loose',
-            theme: isDark ? 'dark' : 'default',
-            flowchart: {
-              useMaxWidth: true,
-              htmlLabels: true,
-              curve: 'basis',
-              nodeSpacing: 28,
-              rankSpacing: 36,
-              padding: 12
-            },
+            startOnLoad: false, securityLevel: 'loose', theme: isDark ? 'dark' : 'default',
+            flowchart: { useMaxWidth: true, htmlLabels: true, curve: 'basis', nodeSpacing: 28, rankSpacing: 36, padding: 12 },
             themeVariables: isDark
-              ? {
-                fontFamily: 'IBM Plex Mono, monospace',
-                fontSize: '12px',
-                lineColor: '#71717A',
-                clusterBkg: '#18181B',
-                clusterBorder: '#3F3F46'
-              }
-              : {
-                fontFamily: 'IBM Plex Mono, monospace',
-                fontSize: '12px',
-                lineColor: '#475569',
-                clusterBkg: '#F8FAFC',
-                clusterBorder: '#CBD5E1'
-              }
+              ? { fontFamily: 'IBM Plex Mono, monospace', fontSize: '12px', lineColor: '#71717A', clusterBkg: '#18181B', clusterBorder: '#3F3F46' }
+              : { fontFamily: 'IBM Plex Mono, monospace', fontSize: '12px', lineColor: '#475569', clusterBkg: '#F8FAFC', clusterBorder: '#CBD5E1' }
           });
-
           mermaidRenderCounter += 1;
-          const renderId = `dg-mermaid-svg-${mermaidRenderCounter}`;
-          const { svg, bindFunctions } = await window.mermaid.render(renderId, graphDefinition, sandbox);
+          const { svg, bindFunctions } = await window.mermaid.render(`dg-mermaid-svg-${mermaidRenderCounter}`, graphDefinition, sandbox);
           container.innerHTML = svg;
-          if (typeof bindFunctions === 'function') {
-            bindFunctions(container);
-          }
-          container.querySelectorAll('a').forEach(anchor => {
-            anchor.setAttribute('target', '_blank');
-            anchor.setAttribute('rel', 'noopener noreferrer');
-          });
-
-          const svgEl = container.querySelector('svg');
-          const mode = container.dataset.viewMode || 'fit';
-          normalizeMermaidSvg(svgEl, mode);
-
-          const viewport = container.closest('.mermaid-scroll-viewport');
-          if (viewport) {
-            viewport.scrollTop = 0;
-            viewport.scrollLeft = 0;
-          }
+          if (typeof bindFunctions === 'function') bindFunctions(container);
+          container.querySelectorAll('a').forEach(a => { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener noreferrer'); });
+          normalizeMermaidSvg(container.querySelector('svg'), container.dataset.viewMode || 'fit');
         } catch (err) {
-          console.error('Mermaid render fallback triggered:', err);
           renderDataGuardFallback(container);
         } finally {
-          if (sandbox.parentNode) {
-            sandbox.parentNode.removeChild(sandbox);
-          }
+          if (sandbox.parentNode) sandbox.parentNode.removeChild(sandbox);
         }
       }
 
       window.__rerenderMermaidDiagrams = () => {
         document.querySelectorAll('[data-dg-mermaid-target]').forEach(el => {
-          if (!el.closest('.hidden')) {
-            renderDataGuardMermaidInto(el);
-          }
+          if (!el.closest('.hidden')) renderDataGuardMermaidInto(el);
         });
       };
 
-      // ==========================================
-      // 2. STRUCTURED PORTFOLIO DATA
-      // ==========================================
+      // Structured Portfolio Data
       const PROJECTS = [
         {
-          id: 'dataguard',
-          featured: true,
-          code: 'SYS-01',
-          title: 'DataGuard AI',
-          categories: ['llm'],
-          roles: ['genai', 'backend', 'fullstack'],
-          description:
-            'A privacy analysis platform that finds personal and financial data, government identifiers, API keys and confidential content, then maps each finding to risk and compliance requirements.',
+          id: 'dataguard', featured: true, code: 'SYS-01', title: 'DataGuard AI', categories: ['llm'], roles: ['genai', 'backend', 'fullstack'],
+          description: 'A privacy analysis platform that finds personal and financial data, government identifiers, API keys and confidential content, then maps each finding to risk and compliance requirements.',
           stack: ['FastAPI', 'LLM', 'RAG', 'ChromaDB', 'Docker'],
           filterTags: ['python', 'fastapi', 'llm', 'llms', 'rag', 'langchain', 'prompt engineering', 'chromadb', 'docker', 'rest apis', 'microservices'],
-          repoUrl: 'https://github.com/rishikroyal/dataguard',
-          repoLabel: 'DataGuard source',
-          hasEmbeddedMermaid: true,
+          repoUrl: 'https://github.com/rishikroyal/dataguard', repoLabel: 'DataGuard source', hasEmbeddedMermaid: true,
           pipeline: [
             { step: '01 INGEST & ROUTE', detail: 'Browser SPA (app.js / api.js) sends requests to FastAPI (main.py), routing across upload.py, misc.py, documents.py, qa.py, and report.py.' },
             { step: '02 DETECT & CLASSIFY', detail: 'Document processor & detection engine extract sensitive PII, financial data, and secrets, scored by risk_classifier.py and masked via redactor.py.' },
@@ -1781,18 +1696,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           sandboxType: 'dataguard'
         },
         {
-          id: 'synapse',
-          featured: true,
-          code: 'SYS-02',
-          title: 'Synapse',
-          categories: ['automation'],
-          roles: ['genai', 'backend', 'fullstack'],
-          description:
-            'A full-stack Instagram automation platform with account sync, real-time messaging, scheduled publishing, AI moderation, lead scoring and workflow automation.',
+          id: 'synapse', featured: true, code: 'SYS-02', title: 'Synapse', categories: ['automation'], roles: ['genai', 'backend', 'fullstack'],
+          description: 'A full-stack Instagram automation platform with account sync, real-time messaging, scheduled publishing, AI moderation, lead scoring and workflow automation.',
           stack: ['FastAPI', 'MongoDB', 'JavaScript', 'webhooks'],
           filterTags: ['python', 'fastapi', 'mongodb', 'javascript', 'webhooks', 'llm', 'llms', 'prompt engineering', 'rest apis', 'microservices'],
-          repoUrl: 'https://github.com/rishikroyal/synapse',
-          repoLabel: 'Synapse source',
+          repoUrl: 'https://github.com/rishikroyal/synapse', repoLabel: 'Synapse source',
           pipeline: [
             { step: '01 EVENT CAPTURE', detail: 'Receives Instagram Graph API webhook events in FastAPI with signature verification and idempotent deduplication.' },
             { step: '02 AI EVALUATION', detail: 'Runs incoming comments and DMs through moderation guardrails and intent-based lead scoring.' },
@@ -1801,18 +1709,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           sandboxType: 'synapse'
         },
         {
-          id: 'smartdesk',
-          featured: false,
-          code: 'SYS-03',
-          title: 'SmartDesk AI',
-          categories: ['llm', 'automation'],
-          roles: ['genai', 'backend', 'fullstack'],
-          description:
-            'Role-based ticketing with AI-assisted analysis, approval workflows and real-time notifications.',
+          id: 'smartdesk', featured: false, code: 'SYS-03', title: 'SmartDesk AI', categories: ['llm', 'automation'], roles: ['genai', 'backend', 'fullstack'],
+          description: 'Role-based ticketing with AI-assisted analysis, approval workflows and real-time notifications.',
           stack: ['FastAPI', 'Jinja', 'SQLAlchemy', 'WebSockets'],
           filterTags: ['python', 'fastapi', 'jinja', 'sqlalchemy', 'websockets', 'llm', 'llms', 'postgresql', 'mysql', 'rest apis'],
-          repoUrl: null,
-          repoLabel: null,
+          repoUrl: null, repoLabel: null,
           pipeline: [
             { step: '01 TICKET TRIAGE', detail: 'Classifies incoming support tickets by urgency, category, and suggested resolution path.' },
             { step: '02 APPROVAL GRAPH', detail: 'Enforces RBAC state transitions persisted via SQLAlchemy ORM.' },
@@ -1821,18 +1722,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           sandboxType: 'json'
         },
         {
-          id: 'csv-importer',
-          featured: false,
-          code: 'SYS-04',
-          title: 'AI CSV Importer',
-          categories: ['llm', 'automation'],
-          roles: ['genai', 'backend', 'fullstack'],
-          description:
-            'Takes lead CSVs of any structure and maps their columns into a standard CRM schema.',
+          id: 'csv-importer', featured: false, code: 'SYS-04', title: 'AI CSV Importer', categories: ['llm', 'automation'], roles: ['genai', 'backend', 'fullstack'],
+          description: 'Takes lead CSVs of any structure and maps their columns into a standard CRM schema.',
           stack: ['FastAPI', 'Next.js'],
           filterTags: ['python', 'fastapi', 'next.js', 'javascript', 'llm', 'llms', 'prompt engineering', 'pandas', 'rest apis'],
-          repoUrl: null,
-          repoLabel: null,
+          repoUrl: null, repoLabel: null,
           pipeline: [
             { step: '01 HEADER PROFILING', detail: 'Extracts column names and sample cell values from arbitrary uploaded CSV files.' },
             { step: '02 SEMANTIC ALIGNMENT', detail: 'Maps messy source headers to canonical CRM fields with confidence scoring.' },
@@ -1841,18 +1735,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           sandboxType: 'csv'
         },
         {
-          id: 'edge-cv',
-          featured: false,
-          code: 'SYS-05',
-          title: 'Edge computer vision',
-          categories: ['vision'],
-          roles: ['genai', 'backend'],
-          description:
-            'Real-time object detection designed for edge deployment on NVIDIA Jetson hardware.',
+          id: 'edge-cv', featured: false, code: 'SYS-05', title: 'Edge computer vision', categories: ['vision'], roles: ['genai', 'backend'],
+          description: 'Real-time object detection designed for edge deployment on NVIDIA Jetson hardware.',
           stack: ['YOLOv8', 'OpenCV', 'Jetson Nano', 'Python'],
           filterTags: ['python', 'yolov8', 'opencv', 'jetson nano', 'linux'],
-          repoUrl: 'https://github.com/rishikroyal/PlateDetection',
-          repoLabel: 'Vision source',
+          repoUrl: 'https://github.com/rishikroyal/PlateDetection', repoLabel: 'Vision source',
           pipeline: [
             { step: '01 FRAME CAPTURE', detail: 'Reads camera stream via OpenCV with frame-skipping and resolution tuning for Jetson Nano.' },
             { step: '02 EDGE INFERENCE', detail: 'Runs quantized YOLOv8 detection weights locally without cloud round-trip latency.' },
@@ -1861,18 +1748,11 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           sandboxType: 'json'
         },
         {
-          id: 'stt-pipeline',
-          featured: false,
-          code: 'SYS-06',
-          title: 'Speech-to-text pipeline',
-          categories: ['vision'],
-          roles: ['genai', 'backend'],
-          description:
-            'Audio transcription with transformer models, from preprocessing through inference.',
+          id: 'stt-pipeline', featured: false, code: 'SYS-06', title: 'Speech-to-text pipeline', categories: ['vision'], roles: ['genai', 'backend'],
+          description: 'Audio transcription with transformer models, from preprocessing through inference.',
           stack: ['Python', 'Transformers', 'Hugging Face'],
           filterTags: ['python', 'transformers', 'hugging face', 'numpy'],
-          repoUrl: 'https://github.com/rishikroyal/SpeechToText',
-          repoLabel: 'Speech-to-text source',
+          repoUrl: 'https://github.com/rishikroyal/SpeechToText', repoLabel: 'Speech-to-text source',
           pipeline: [
             { step: '01 AUDIO PREP', detail: 'Resamples waveform to 16kHz mono, normalizes amplitude, and chunks long recordings.' },
             { step: '02 ACOUSTIC ENCODING', detail: 'Extracts log-Mel spectrogram features compatible with Hugging Face transformer checkpoints.' },
@@ -1883,53 +1763,19 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
       ];
 
       const SKILLS_DATA = [
-        {
-          category: 'AI and ML',
-          items: ['RAG', 'LangChain', 'LLMs', 'prompt engineering', 'Transformers', 'Hugging Face', 'OpenCV']
-        },
-        {
-          category: 'Backend',
-          items: ['Python', 'FastAPI', 'Flask', 'REST APIs', 'webhooks', 'microservices']
-        },
-        {
-          category: 'Data',
-          items: ['MongoDB', 'MySQL', 'PostgreSQL', 'Pandas', 'NumPy', 'Power BI']
-        },
-        {
-          category: 'Engineering',
-          items: ['JavaScript', 'Git', 'Docker', 'AWS', 'GitHub Actions', 'Linux', 'DSA']
-        }
+        { category: 'AI and ML', items: ['RAG', 'LangChain', 'LLMs', 'prompt engineering', 'Transformers', 'Hugging Face', 'OpenCV'] },
+        { category: 'Backend', items: ['Python', 'FastAPI', 'Flask', 'REST APIs', 'webhooks', 'microservices'] },
+        { category: 'Data', items: ['MongoDB', 'MySQL', 'PostgreSQL', 'Pandas', 'NumPy', 'Power BI'] },
+        { category: 'Engineering', items: ['JavaScript', 'Git', 'Docker', 'AWS', 'GitHub Actions', 'Linux', 'DSA'] }
       ];
 
-      // ==========================================
-      // 3. HERO WORKBENCH (TOPOLOGY & SCHEMA PREVIEW)
-      // ==========================================
+      // Hero Workbench
       const TOPO_INFO = {
-        ingest: {
-          title: '01 · INGESTION LAYER (FastAPI & Webhooks)',
-          desc: 'Validates inbound REST payloads, CSV uploads, and webhook events using Pydantic schemas with async workers and signature verification.',
-          projects: 'Used in: DataGuard AI, Synapse, SmartDesk AI, AI CSV Importer'
-        },
-        retrieval: {
-          title: '02 · RETRIEVAL & VECTOR LAYER (ChromaDB & RAG)',
-          desc: 'Chunks documents with semantic overlap, embeds passages, and retrieves grounded context for compliance mapping and Q&A.',
-          projects: 'Used in: DataGuard AI, Knowledge Pipelines'
-        },
-        reasoning: {
-          title: '03 · LLM ORCHESTRATION & INFERENCE',
-          desc: 'Structured prompt pipelines with schema-enforced JSON outputs, moderation guardrails, and transformer inference.',
-          projects: 'Used in: DataGuard AI, Synapse, AI CSV Importer, Speech-to-Text'
-        },
-        storage: {
-          title: '04 · PERSISTENCE & AUDIT LOGS (MongoDB / PostgreSQL / SQLite)',
-          desc: 'Stores relational ticket workflows via SQLAlchemy, high-throughput automation state in MongoDB, and compliance audit ledgers in SQLite.',
-          projects: 'Used in: Synapse, SmartDesk AI, DataGuard AI'
-        },
-        deploy: {
-          title: '05 · CONTAINERIZED DEPLOYMENT (Docker & AWS)',
-          desc: 'Reproducible multi-stage Docker builds, GitHub Actions CI/CD workflows, and Linux server deployment.',
-          projects: 'Used in: DataGuard AI, Production APIs'
-        }
+        ingest: { title: '01 · INGESTION LAYER (FastAPI & Webhooks)', desc: 'Validates inbound REST payloads, CSV uploads, and webhook events using Pydantic schemas with async workers and signature verification.', projects: 'Used in: DataGuard AI, Synapse, SmartDesk AI, AI CSV Importer' },
+        retrieval: { title: '02 · RETRIEVAL & VECTOR LAYER (ChromaDB & RAG)', desc: 'Chunks documents with semantic overlap, embeds passages, and retrieves grounded context for compliance mapping and Q&A.', projects: 'Used in: DataGuard AI, Knowledge Pipelines' },
+        reasoning: { title: '03 · LLM ORCHESTRATION & INFERENCE', desc: 'Structured prompt pipelines with schema-enforced JSON outputs, moderation guardrails, and transformer inference.', projects: 'Used in: DataGuard AI, Synapse, AI CSV Importer, Speech-to-Text' },
+        storage: { title: '04 · PERSISTENCE & AUDIT LOGS (MongoDB / PostgreSQL / SQLite)', desc: 'Stores relational ticket workflows via SQLAlchemy, high-throughput automation state in MongoDB, and compliance audit ledgers in SQLite.', projects: 'Used in: Synapse, SmartDesk AI, DataGuard AI' },
+        deploy: { title: '05 · CONTAINERIZED DEPLOYMENT (Docker & AWS)', desc: 'Reproducible multi-stage Docker builds, GitHub Actions CI/CD workflows, and Linux server deployment.', projects: 'Used in: DataGuard AI, Production APIs' }
       };
 
       const wbTabTopo = document.getElementById('wb-tab-topology');
@@ -1941,13 +1787,8 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         const isTopo = tab === 'topology';
         wbViewTopo.classList.toggle('hidden', !isTopo);
         wbViewPg.classList.toggle('hidden', isTopo);
-
-        wbTabTopo.className = isTopo
-          ? 'px-2.5 py-1 rounded text-xs font-mono font-medium bg-ink text-white transition-colors cursor-pointer'
-          : 'px-2.5 py-1 rounded text-xs font-mono font-medium text-body hover:text-ink transition-colors cursor-pointer';
-        wbTabPg.className = !isTopo
-          ? 'px-2.5 py-1 rounded text-xs font-mono font-medium bg-ink text-white transition-colors cursor-pointer'
-          : 'px-2.5 py-1 rounded text-xs font-mono font-medium text-body hover:text-ink transition-colors cursor-pointer';
+        wbTabTopo.className = isTopo ? 'px-2.5 py-1 rounded text-xs font-mono font-medium bg-ink text-white transition-colors cursor-pointer' : 'px-2.5 py-1 rounded text-xs font-mono font-medium text-body hover:text-ink transition-colors cursor-pointer';
+        wbTabPg.className = !isTopo ? 'px-2.5 py-1 rounded text-xs font-mono font-medium bg-ink text-white transition-colors cursor-pointer' : 'px-2.5 py-1 rounded text-xs font-mono font-medium text-body hover:text-ink transition-colors cursor-pointer';
       }
 
       if (wbTabTopo && wbTabPg) {
@@ -1957,14 +1798,9 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
 
       document.querySelectorAll('.topo-node').forEach(node => {
         node.addEventListener('click', () => {
-          document.querySelectorAll('.topo-node rect').forEach(r => {
-            r.setAttribute('stroke', 'var(--border-hairline)');
-            r.setAttribute('stroke-width', '1.5');
-          });
+          document.querySelectorAll('.topo-node rect').forEach(r => { r.setAttribute('stroke', 'var(--border-hairline)'); r.setAttribute('stroke-width', '1.5'); });
           const rect = node.querySelector('rect');
-          rect.setAttribute('stroke', '#3B82F6');
-          rect.setAttribute('stroke-width', '2');
-
+          rect.setAttribute('stroke', '#3B82F6'); rect.setAttribute('stroke-width', '2');
           const info = TOPO_INFO[node.dataset.node];
           if (info) {
             document.getElementById('topo-node-title').textContent = info.title;
@@ -1974,64 +1810,31 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         });
       });
 
-      // Schema Preview Contract Spec
       const PG_PRESETS = {
         dataguard: {
           input: '{\n  "document_text": "Applicant: Aarav Sharma, PAN: ABCDE1234F, Key: sk_live_98a7bc21",\n  "compliance_framework": "DPDP_GDPR"\n}',
-          schema: {
-            endpoint: 'POST /api/v1/scan',
-            framework: 'DPDP_GDPR',
-            detected_entities: [
-              { type: 'PERSON_NAME', value: 'Aarav Sharma', risk: 'MEDIUM' },
-              { type: 'IN_PAN_NUMBER', value: 'ABCDE1234F', risk: 'HIGH' },
-              { type: 'API_SECRET_KEY', value: 'sk_live_98a7bc21', risk: 'CRITICAL' }
-            ],
-            overall_risk: 'CRITICAL',
-            recommended_action: 'Mask secret key and encrypt PII before downstream storage'
-          }
+          schema: { endpoint: 'POST /api/v1/scan', framework: 'DPDP_GDPR', detected_entities: [{ type: 'PERSON_NAME', value: 'Aarav Sharma', risk: 'MEDIUM' }, { type: 'IN_PAN_NUMBER', value: 'ABCDE1234F', risk: 'HIGH' }, { type: 'API_SECRET_KEY', value: 'sk_live_98a7bc21', risk: 'CRITICAL' }], overall_risk: 'CRITICAL', recommended_action: 'Mask secret key and encrypt PII before downstream storage' }
         },
         synapse: {
           input: '{\n  "event": "instagram.comment",\n  "username": "rohan_builds",\n  "text": "Can you share pricing and API docs for your automation tool?"\n}',
-          schema: {
-            endpoint: 'POST /api/v1/webhooks/instagram',
-            moderation: 'SAFE',
-            intent: 'HIGH_INTENT_LEAD',
-            lead_score: 91,
-            workflow_action: 'TRIGGER_DM_ONBOARDING_FLOW'
-          }
+          schema: { endpoint: 'POST /api/v1/webhooks/instagram', moderation: 'SAFE', intent: 'HIGH_INTENT_LEAD', lead_score: 91, workflow_action: 'TRIGGER_DM_ONBOARDING_FLOW' }
         },
         csv: {
           input: '{\n  "headers": ["Full_Name_Lead", "Work_Email_Addr", "Company_Org"],\n  "sample_row": ["Meera Nair", "meera@acme.io", "Acme Labs"]\n}',
-          schema: {
-            endpoint: 'POST /api/v1/import/map',
-            target_crm_schema: {
-              Full_Name_Lead: 'contact.full_name',
-              Work_Email_Addr: 'contact.email',
-              Company_Org: 'account.company_name'
-            },
-            validation_status: 'READY_FOR_UPSERT'
-          }
+          schema: { endpoint: 'POST /api/v1/import/map', target_crm_schema: { Full_Name_Lead: 'contact.full_name', Work_Email_Addr: 'contact.email', Company_Org: 'account.company_name' }, validation_status: 'READY_FOR_UPSERT' }
         }
       };
 
-      const pgEndpoint = document.getElementById('pg-endpoint');
-      const pgInput = document.getElementById('pg-input');
-      const pgOutput = document.getElementById('pg-output');
-      const pgRunBtn = document.getElementById('pg-run-btn');
-      const pgStatus = document.getElementById('pg-status');
-
+      const pgEndpoint = document.getElementById('pg-endpoint'), pgInput = document.getElementById('pg-input'), pgOutput = document.getElementById('pg-output'), pgRunBtn = document.getElementById('pg-run-btn'), pgStatus = document.getElementById('pg-status');
       function loadPlaygroundPreset(key) {
         const preset = PG_PRESETS[key];
         if (!preset) return;
         pgInput.value = preset.input;
         pgOutput.textContent = JSON.stringify(preset.schema, null, 2);
       }
-
       if (pgEndpoint && pgRunBtn) {
         loadPlaygroundPreset('dataguard');
-        pgEndpoint.addEventListener('change', () => {
-          loadPlaygroundPreset(pgEndpoint.value);
-        });
+        pgEndpoint.addEventListener('change', () => loadPlaygroundPreset(pgEndpoint.value));
         pgRunBtn.addEventListener('click', () => {
           const preset = PG_PRESETS[pgEndpoint.value];
           try {
@@ -2047,12 +1850,9 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         });
       }
 
-      // ==========================================
-      // 4. INTERACTIVE WORK FILTERING & RENDERING
-      // ==========================================
+      // Selected Work
       let activeRole = 'all';
       let activeSkill = null;
-
       const flagshipList = document.getElementById('flagship-list');
       const secondaryGrid = document.getElementById('secondary-grid');
       const filterBanner = document.getElementById('active-filter-banner');
@@ -2061,9 +1861,7 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
 
       function matchesCurrentFilters(project) {
         const roleMatch = activeRole === 'all' || project.roles.includes(activeRole);
-        const skillMatch =
-          !activeSkill ||
-          project.filterTags.some(t => t.toLowerCase() === activeSkill.toLowerCase());
+        const skillMatch = !activeSkill || project.filterTags.some(t => t.toLowerCase() === activeSkill.toLowerCase());
         return roleMatch && skillMatch;
       }
 
@@ -2079,208 +1877,78 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
 
       function buildInlineWidget(projectId) {
         if (projectId === 'dataguard') {
-          return `
-            <div class="mt-4 space-y-3">
-              <div class="p-3 rounded-md bg-surface/80 border border-rule flex flex-wrap items-center justify-between gap-2">
-                <div class="font-mono text-xs text-ink" id="mini-dg-text">
-                  Sample: <span class="text-body">priya@corp.in · PAN: ABCDE1234F · sk_live_98a</span>
-                </div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <button type="button" data-mini-dg-toggle="false"
-                    class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-accent transition-colors cursor-pointer">
-                    Preview Redaction
-                  </button>
-                  <button type="button" id="dg-card-arch-toggle" aria-expanded="false"
-                    class="px-2.5 py-1 rounded bg-accentTint hover:bg-accent hover:text-white border border-blue-200/80 font-mono text-[11px] font-semibold text-accent transition-colors cursor-pointer">
-                    View System Blueprint ▾
-                  </button>
-                </div>
-              </div>
-
-              <!-- Collapsible Embedded Mermaid Architecture Blueprint -->
-              <div id="dg-card-arch-panel" class="hidden rounded-lg border border-rule bg-paper overflow-hidden">
-                <div class="px-3.5 py-2.5 bg-surface/90 hairline-b flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex items-center gap-2">
-                    <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
-                    <span class="font-mono text-[11px] font-semibold text-ink uppercase tracking-wider">DataGuard AI · Interactive Module Topology</span>
-                  </div>
-                  <div class="flex items-center gap-2 font-mono text-[10px] text-muted">
-                    <span class="hidden sm:inline">Click any node to open source ↗</span>
-                    <div class="inline-flex rounded border border-rule bg-card overflow-hidden" role="group" aria-label="Blueprint zoom controls">
-                      <button type="button" data-dg-view-mode="fit" class="px-2 py-0.5 bg-ink text-white font-semibold cursor-pointer" title="Fit entire diagram to view">Fit</button>
-                      <button type="button" data-dg-view-mode="100" class="px-2 py-0.5 text-ink hover:bg-surface border-x border-rule cursor-pointer" title="100% scale">100%</button>
-                      <button type="button" data-dg-view-mode="125" class="px-2 py-0.5 text-ink hover:bg-surface cursor-pointer" title="125% scale">125%</button>
-                    </div>
-                  </div>
-                </div>
-                <div class="mermaid-scroll-viewport p-3 sm:p-4 overflow-auto max-h-[680px]">
-                  <div id="dg-card-mermaid-canvas" data-dg-mermaid-target="card" data-view-mode="fit"
-                    class="mermaid-diagram-wrap is-fit">
-                    <div class="font-mono text-xs text-muted py-6 text-center">Rendering architecture blueprint...</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          `;
+          return `<div class="mt-4 space-y-3"><div class="p-3 rounded-md bg-surface/80 border border-rule flex flex-wrap items-center justify-between gap-2"><div class="font-mono text-xs text-ink" id="mini-dg-text">Sample: <span class="text-body">priya@corp.in · PAN: ABCDE1234F · sk_live_98a</span></div><div class="flex flex-wrap items-center gap-2"><button type="button" data-mini-dg-toggle="false" class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-accent transition-colors cursor-pointer">Preview Redaction</button><button type="button" id="dg-card-arch-toggle" aria-expanded="false" class="px-2.5 py-1 rounded bg-accentTint hover:bg-accent hover:text-white border border-blue-200/80 font-mono text-[11px] font-semibold text-accent transition-colors cursor-pointer">View System Blueprint ▾</button></div></div><div id="dg-card-arch-panel" class="hidden rounded-lg border border-rule bg-paper overflow-hidden"><div class="px-3.5 py-2.5 bg-surface/90 hairline-b flex flex-wrap items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span><span class="font-mono text-[11px] font-semibold text-ink uppercase tracking-wider">DataGuard AI · Interactive Module Topology</span></div><div class="flex items-center gap-2 font-mono text-[10px] text-muted"><span class="hidden sm:inline">Click any node to open source ↗</span><div class="inline-flex rounded border border-rule bg-card overflow-hidden" role="group"><button type="button" data-dg-view-mode="fit" class="px-2 py-0.5 bg-ink text-white font-semibold cursor-pointer">Fit</button><button type="button" data-dg-view-mode="100" class="px-2 py-0.5 text-ink hover:bg-surface border-x border-rule cursor-pointer">100%</button><button type="button" data-dg-view-mode="125" class="px-2 py-0.5 text-ink hover:bg-surface cursor-pointer">125%</button></div></div></div><div class="mermaid-scroll-viewport p-3 sm:p-4 overflow-auto max-h-[680px]"><div id="dg-card-mermaid-canvas" data-dg-mermaid-target="card" data-view-mode="fit" class="mermaid-diagram-wrap is-fit"><div class="font-mono text-xs text-muted py-6 text-center">Rendering architecture blueprint...</div></div></div></div></div>`;
         }
         if (projectId === 'synapse') {
-          return `
-            <div class="mt-4 p-3 rounded-md bg-surface/80 border border-rule flex flex-wrap items-center justify-between gap-2">
-              <div class="font-mono text-xs text-ink" id="mini-syn-feed">
-                Webhook: <span class="text-body">comment.created → Lead Score: 92 (High Intent)</span>
-              </div>
-              <button type="button" id="mini-syn-next"
-                class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-accent transition-colors cursor-pointer">
-                Next Payload →
-              </button>
-            </div>
-          `;
+          return `<div class="mt-4 p-3 rounded-md bg-surface/80 border border-rule flex flex-wrap items-center justify-between gap-2"><div class="font-mono text-xs text-ink" id="mini-syn-feed">Webhook: <span class="text-body">comment.created → Lead Score: 92 (High Intent)</span></div><button type="button" id="mini-syn-next" class="px-2.5 py-1 rounded bg-card hover:bg-ink hover:text-white border border-rule font-mono text-[11px] text-accent transition-colors cursor-pointer">Next Payload →</button></div>`;
         }
         if (projectId === 'smartdesk') {
-          return `
-            <div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-2">
-              <span class="font-mono text-[11px] text-body" id="mini-sd-state">Ticket #402 · State: AI_TRIAGED</span>
-              <button type="button" id="mini-sd-btn"
-                class="px-2 py-0.5 rounded bg-card border border-rule hover:border-ink font-mono text-[11px] text-ink cursor-pointer">
-                Advance State
-              </button>
-            </div>
-          `;
+          return `<div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-2"><span class="font-mono text-[11px] text-body" id="mini-sd-state">Ticket #402 · State: AI_TRIAGED</span><button type="button" id="mini-sd-btn" class="px-2 py-0.5 rounded bg-card border border-rule hover:border-ink font-mono text-[11px] text-ink cursor-pointer">Advance State</button></div>`;
         }
         if (projectId === 'csv-importer') {
-          return `
-            <div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-2">
-              <span class="font-mono text-[11px] text-body" id="mini-csv-map">Cust_Mail_01 → <strong class="text-accent">lead.email</strong></span>
-              <button type="button" id="mini-csv-btn"
-                class="px-2 py-0.5 rounded bg-card border border-rule hover:border-ink font-mono text-[11px] text-ink cursor-pointer">
-                Next Column
-              </button>
-            </div>
-          `;
+          return `<div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-2"><span class="font-mono text-[11px] text-body" id="mini-csv-map">Cust_Mail_01 → <strong class="text-accent">lead.email</strong></span><button type="button" id="mini-csv-btn" class="px-2 py-0.5 rounded bg-card border border-rule hover:border-ink font-mono text-[11px] text-ink cursor-pointer">Next Column</button></div>`;
         }
         if (projectId === 'edge-cv') {
-          return `
-            <div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-3">
-              <span class="font-mono text-[11px] text-body">Conf Threshold: <strong id="mini-cv-val" class="text-ink">0.75</strong></span>
-              <input type="range" id="mini-cv-slider" min="50" max="95" value="75" class="w-24 accent-blue-600 cursor-pointer">
-            </div>
-          `;
+          return `<div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-3"><span class="font-mono text-[11px] text-body">Conf Threshold: <strong id="mini-cv-val" class="text-ink">0.75</strong></span><input type="range" id="mini-cv-slider" min="50" max="95" value="75" class="w-24 accent-blue-600 cursor-pointer"></div>`;
         }
         if (projectId === 'stt-pipeline') {
-          return `
-            <div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-2">
-              <span class="font-mono text-[11px] text-body truncate" id="mini-stt-out">16kHz PCM → Log-Mel Features</span>
-              <button type="button" id="mini-stt-btn"
-                class="px-2 py-0.5 rounded bg-card border border-rule hover:border-ink font-mono text-[11px] text-ink shrink-0 cursor-pointer">
-                Next Stage
-              </button>
-            </div>
-          `;
+          return `<div class="mt-4 p-2.5 rounded-md bg-surface/80 border border-rule flex items-center justify-between gap-2"><span class="font-mono text-[11px] text-body truncate" id="mini-stt-out">16kHz PCM → Log-Mel Features</span><button type="button" id="mini-stt-btn" class="px-2 py-0.5 rounded bg-card border border-rule hover:border-ink font-mono text-[11px] text-ink shrink-0 cursor-pointer">Next Stage</button></div>`;
         }
         return '';
       }
 
       function bindInlineWidgets() {
-        // DataGuard Mini Redactor
         const dgBtn = document.querySelector('[data-mini-dg-toggle]');
         if (dgBtn) {
           dgBtn.addEventListener('click', () => {
-            const isRedacted = dgBtn.dataset.miniDgToggle === 'true';
-            const nextState = !isRedacted;
+            const nextState = dgBtn.dataset.miniDgToggle !== 'true';
             dgBtn.dataset.miniDgToggle = String(nextState);
             const target = document.getElementById('mini-dg-text');
-            if (nextState) {
-              target.innerHTML = 'Redacted: <span class="text-emerald-600 font-medium">[EMAIL] · PAN: [REDACTED_ID] · [SECRET_KEY]</span>';
-              dgBtn.textContent = 'Show Original';
-            } else {
-              target.innerHTML = 'Sample: <span class="text-body">priya@corp.in · PAN: ABCDE1234F · sk_live_98a</span>';
-              dgBtn.textContent = 'Preview Redaction';
-            }
+            target.innerHTML = nextState
+              ? 'Redacted: <span class="text-emerald-600 font-medium">[EMAIL] · PAN: [REDACTED_ID] · [SECRET_KEY]</span>'
+              : 'Sample: <span class="text-body">priya@corp.in · PAN: ABCDE1234F · sk_live_98a</span>';
+            dgBtn.textContent = nextState ? 'Show Original' : 'Preview Redaction';
           });
         }
-
-        // DataGuard Inline Architecture Blueprint Toggle & Zoom
         const dgArchToggle = document.getElementById('dg-card-arch-toggle');
         const dgArchPanel = document.getElementById('dg-card-arch-panel');
         const dgCardCanvas = document.getElementById('dg-card-mermaid-canvas');
         if (dgArchToggle && dgArchPanel && dgCardCanvas) {
           let dgRendered = false;
           setupDiagramToolbar(dgArchPanel);
-
           dgArchToggle.addEventListener('click', () => {
             const willOpen = dgArchPanel.classList.contains('hidden');
             dgArchPanel.classList.toggle('hidden', !willOpen);
             dgArchToggle.setAttribute('aria-expanded', String(willOpen));
             dgArchToggle.textContent = willOpen ? 'Hide System Blueprint ▴' : 'View System Blueprint ▾';
-            if (willOpen && !dgRendered) {
-              dgRendered = true;
-              renderDataGuardMermaidInto(dgCardCanvas);
-            }
+            if (willOpen && !dgRendered) { dgRendered = true; renderDataGuardMermaidInto(dgCardCanvas); }
           });
         }
-
-        // Synapse Mini Event Ticker
         const synBtn = document.getElementById('mini-syn-next');
         if (synBtn) {
-          const synEvents = [
-            'comment.created → Lead Score: 92 (High Intent)',
-            'dm.received → AI Moderation: Safe · Auto-Reply Queued',
-            'media.scheduled → Carousel Published via Graph API'
-          ];
+          const synEvents = ['comment.created → Lead Score: 92 (High Intent)', 'dm.received → AI Moderation: Safe · Auto-Reply Queued', 'media.scheduled → Carousel Published via Graph API'];
           let idx = 0;
-          synBtn.addEventListener('click', () => {
-            idx = (idx + 1) % synEvents.length;
-            document.getElementById('mini-syn-feed').innerHTML = `Webhook: <span class="text-body">${synEvents[idx]}</span>`;
-          });
+          synBtn.addEventListener('click', () => { idx = (idx + 1) % synEvents.length; document.getElementById('mini-syn-feed').innerHTML = `Webhook: <span class="text-body">${synEvents[idx]}</span>`; });
         }
-
-        // SmartDesk State Cycler
         const sdBtn = document.getElementById('mini-sd-btn');
         if (sdBtn) {
           const states = ['AI_TRIAGED', 'PENDING_APPROVAL', 'APPROVED · WS_NOTIFIED'];
           let sIdx = 0;
-          sdBtn.addEventListener('click', () => {
-            sIdx = (sIdx + 1) % states.length;
-            document.getElementById('mini-sd-state').textContent = `Ticket #402 · State: ${states[sIdx]}`;
-          });
+          sdBtn.addEventListener('click', () => { sIdx = (sIdx + 1) % states.length; document.getElementById('mini-sd-state').textContent = `Ticket #402 · State: ${states[sIdx]}`; });
         }
-
-        // CSV Mapper Cycler
         const csvBtn = document.getElementById('mini-csv-btn');
         if (csvBtn) {
-          const maps = [
-            ['Cust_Mail_01', 'lead.email'],
-            ['Org_Title', 'account.company'],
-            ['Ph_Mobile', 'contact.phone']
-          ];
+          const maps = [['Cust_Mail_01', 'lead.email'], ['Org_Title', 'account.company'], ['Ph_Mobile', 'contact.phone']];
           let cIdx = 0;
-          csvBtn.addEventListener('click', () => {
-            cIdx = (cIdx + 1) % maps.length;
-            document.getElementById('mini-csv-map').innerHTML = `${maps[cIdx][0]} → <strong class="text-accent">${maps[cIdx][1]}</strong>`;
-          });
+          csvBtn.addEventListener('click', () => { cIdx = (cIdx + 1) % maps.length; document.getElementById('mini-csv-map').innerHTML = `${maps[cIdx][0]} → <strong class="text-accent">${maps[cIdx][1]}</strong>`; });
         }
-
-        // CV Confidence Slider
         const cvSlider = document.getElementById('mini-cv-slider');
-        if (cvSlider) {
-          cvSlider.addEventListener('input', () => {
-            document.getElementById('mini-cv-val').textContent = (Number(cvSlider.value) / 100).toFixed(2);
-          });
-        }
-
-        // STT Stage Stepper
+        if (cvSlider) { cvSlider.addEventListener('input', () => { document.getElementById('mini-cv-val').textContent = (Number(cvSlider.value) / 100).toFixed(2); }); }
         const sttBtn = document.getElementById('mini-stt-btn');
         if (sttBtn) {
-          const stages = [
-            '16kHz PCM → Log-Mel Features',
-            'Transformer Encoder → Attention States',
-            'Beam Decode → Clean Transcript Output'
-          ];
+          const stages = ['16kHz PCM → Log-Mel Features', 'Transformer Encoder → Attention States', 'Beam Decode → Clean Transcript Output'];
           let stIdx = 0;
-          sttBtn.addEventListener('click', () => {
-            stIdx = (stIdx + 1) % stages.length;
-            document.getElementById('mini-stt-out').textContent = stages[stIdx];
-          });
+          sttBtn.addEventListener('click', () => { stIdx = (stIdx + 1) % stages.length; document.getElementById('mini-stt-out').textContent = stages[stIdx]; });
         }
       }
 
@@ -2296,9 +1964,7 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
           filterBanner.classList.add('hidden');
         }
 
-        flagshipList.innerHTML = featured
-          .map(
-            p => `
+        flagshipList.innerHTML = featured.map(p => `
           <article class="spotlight-card group bg-card rounded-lg border border-rule hover:border-ink/40 p-6 sm:p-8 transition-all duration-200 shadow-sm">
             <div class="relative z-10">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -2309,93 +1975,43 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
               </div>
               <div class="flex flex-wrap items-baseline justify-between gap-4">
                 <h3 class="flagship-title font-display text-2xl sm:text-3xl font-bold text-ink group-hover:text-accent transition-colors">${p.title}</h3>
-                <button type="button" data-inspect="${p.id}"
-                  class="inline-flex items-center gap-2 px-3.5 py-2 rounded-md bg-surface hover:bg-ink hover:text-white text-ink font-mono text-xs font-medium border border-rule hover:border-ink transition-colors cursor-pointer">
-                  <span>Inspect Architecture &amp; Schema</span>
-                  <span aria-hidden="true">→</span>
+                <button type="button" data-inspect="${p.id}" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-md bg-surface hover:bg-ink hover:text-white text-ink font-mono text-xs font-medium border border-rule hover:border-ink transition-colors cursor-pointer">
+                  <span>Inspect Architecture &amp; Schema</span><span aria-hidden="true">→</span>
                 </button>
               </div>
               <p class="mt-3 text-base text-body leading-relaxed max-w-2xl">${p.description}</p>
-
               ${buildInlineWidget(p.id)}
-
               <div class="mt-5 pt-4 hairline-t flex flex-wrap items-center justify-between gap-4">
                 <div class="flex flex-wrap items-center gap-1.5">
-                  ${p.stack
-                .map(
-                  tech =>
-                    `<button type="button" data-skill-filter="${tech}" class="px-2.5 py-1 rounded bg-surface hover:bg-accentTint hover:text-accent border border-rule font-mono text-xs text-body transition-colors cursor-pointer">${tech}</button>`
-                )
-                .join('')}
+                  ${p.stack.map(tech => `<button type="button" data-skill-filter="${tech}" class="px-2.5 py-1 rounded bg-surface hover:bg-accentTint hover:text-accent border border-rule font-mono text-xs text-body transition-colors cursor-pointer">${tech}</button>`).join('')}
                 </div>
               </div>
             </div>
           </article>
-        `
-          )
-          .join('');
+        `).join('');
 
-        secondaryGrid.innerHTML = secondary
-          .map(
-            p => `
+        secondaryGrid.innerHTML = secondary.map(p => `
           <article class="spotlight-card group bg-card rounded-lg border border-rule hover:border-ink/40 p-6 flex flex-col justify-between transition-all duration-200 shadow-sm">
             <div class="relative z-10">
               <div class="flex items-center justify-between gap-2 mb-2.5">
                 <span class="font-mono text-[11px] text-muted">${p.code}</span>
-                <button type="button" data-inspect="${p.id}"
-                  class="font-mono text-xs text-accent hover:text-accentHover font-medium underline underline-offset-4 cursor-pointer">
-                  Inspect →
-                </button>
+                <button type="button" data-inspect="${p.id}" class="font-mono text-xs text-accent hover:text-accentHover font-medium underline underline-offset-4 cursor-pointer">Inspect →</button>
               </div>
               <h3 class="text-xl font-semibold text-ink tracking-tight group-hover:text-accent transition-colors">${p.title}</h3>
               <p class="mt-2.5 text-sm text-body leading-relaxed">${p.description}</p>
               ${buildInlineWidget(p.id)}
             </div>
-
             <div class="relative z-10 mt-5 pt-4 hairline-t flex flex-wrap items-center justify-between gap-3">
               <div class="flex flex-wrap gap-1.5">
-                ${p.stack
-                .map(
-                  tech =>
-                    `<button type="button" data-skill-filter="${tech}" class="px-2 py-0.5 rounded bg-surface hover:bg-accentTint hover:text-accent border border-rule font-mono text-[11px] text-body transition-colors cursor-pointer">${tech}</button>`
-                )
-                .join('')}
+                ${p.stack.map(tech => `<button type="button" data-skill-filter="${tech}" class="px-2 py-0.5 rounded bg-surface hover:bg-accentTint hover:text-accent border border-rule font-mono text-[11px] text-body transition-colors cursor-pointer">${tech}</button>`).join('')}
               </div>
-              ${p.repoUrl
-                ? `<a href="${p.repoUrl}" target="_blank" rel="noopener" class="font-mono text-xs text-ink hover:text-accent font-medium underline underline-offset-4">${p.repoLabel} ↗</a>`
-                : ''
-              }
+              ${p.repoUrl ? `<a href="${p.repoUrl}" target="_blank" rel="noopener" class="font-mono text-xs text-ink hover:text-accent font-medium underline underline-offset-4">${p.repoLabel} ↗</a>` : ''}
             </div>
           </article>
-        `
-          )
-          .join('');
+        `).join('');
 
-        if (visibleProjects.length === 0) {
-          flagshipList.innerHTML = `
-            <div class="p-8 rounded-lg border border-rule bg-card text-center">
-              <p class="text-body font-medium">No projects match this combination.</p>
-              <button type="button" id="reset-all-filters" class="mt-3 px-4 py-2 rounded bg-ink text-white font-mono text-xs cursor-pointer">Reset Filters</button>
-            </div>
-          `;
-          const resetBtn = document.getElementById('reset-all-filters');
-          if (resetBtn) {
-            resetBtn.addEventListener('click', () => {
-              activeRole = 'all';
-              activeSkill = null;
-              updateRoleButtons();
-              renderProjects();
-            });
-          }
-        }
-
-        document.querySelectorAll('[data-inspect]').forEach(btn => {
-          btn.addEventListener('click', () => openInspector(btn.dataset.inspect));
-        });
-        document.querySelectorAll('[data-skill-filter]').forEach(btn => {
-          btn.addEventListener('click', () => setSkillFilter(btn.dataset.skillFilter));
-        });
-
+        document.querySelectorAll('[data-inspect]').forEach(btn => btn.addEventListener('click', () => openInspector(btn.dataset.inspect)));
+        document.querySelectorAll('[data-skill-filter]').forEach(btn => btn.addEventListener('click', () => setSkillFilter(btn.dataset.skillFilter)));
         attachSpotlightEffect();
         bindInlineWidgets();
       }
@@ -2413,395 +2029,382 @@ class node_docstore,node_audit,node_pdf toneIndigo</script>
         activeSkill = activeSkill && activeSkill.toLowerCase() === skill.toLowerCase() ? null : skill;
         renderProjects();
         renderSkillsMatrix();
-        if (activeSkill) {
-          document.getElementById('work').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
+        if (activeSkill) document.getElementById('work').scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
 
       document.querySelectorAll('.role-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          activeRole = btn.dataset.role;
-          updateRoleButtons();
-          renderProjects();
-        });
+        btn.addEventListener('click', () => { activeRole = btn.dataset.role; updateRoleButtons(); renderProjects(); });
       });
+      if (clearFilterBtn) clearFilterBtn.addEventListener('click', () => { activeSkill = null; renderProjects(); renderSkillsMatrix(); });
 
-      if (clearFilterBtn) {
-        clearFilterBtn.addEventListener('click', () => {
-          activeSkill = null;
-          renderProjects();
-          renderSkillsMatrix();
-        });
-      }
-
-      // ==========================================
-      // 5. PINGBIX IDEMPOTENT RETRY PATTERN DEMO
-      // ==========================================
-      const pingbixLog = document.getElementById('pingbix-log');
-      const simOkBtn = document.getElementById('sim-webhook-ok');
-      const simFailBtn = document.getElementById('sim-webhook-fail');
-
+      // PINGBIX Retry Pattern Demo
+      const pingbixLog = document.getElementById('pingbix-log'), simOkBtn = document.getElementById('sim-webhook-ok'), simFailBtn = document.getElementById('sim-webhook-fail');
       function appendPingbixLog(htmlLine) {
         if (!pingbixLog) return;
         const row = document.createElement('div');
         row.innerHTML = htmlLine;
         pingbixLog.appendChild(row);
-        while (pingbixLog.children.length > 5) {
-          pingbixLog.removeChild(pingbixLog.firstChild);
+        while (pingbixLog.children.length > 5) pingbixLog.removeChild(pingbixLog.firstChild);
+      }
+      if (simOkBtn && simFailBtn) {
+        let evtCounter = 8842;
+        simOkBtn.addEventListener('click', () => { evtCounter += 1; appendPingbixLog(`<span class="text-emerald-400">[OK]</span> POST /webhooks/dispatch · event_id=evt_${evtCounter} · 200 OK`); });
+        simFailBtn.addEventListener('click', () => {
+          evtCounter += 1; const id = evtCounter;
+          appendPingbixLog(`<span class="text-amber-400">[503]</span> Downstream timeout on evt_${id} · scheduling backoff retry...`);
+          setTimeout(() => appendPingbixLog(`<span class="text-blue-400">[RETRY]</span> Idempotent replay evt_${id} succeeded · 200 OK`), 650);
+        });
+      }
+
+      // ==========================================
+      // LIVE GITHUB SPRINT TRACKER (github.com/rishikroyal/progress)
+      // ==========================================
+      const SPRINT_CURRICULUM = [{ "day": 1, "week": "Week 1", "pattern": "Arrays & Hashing", "easy": "Contains Duplicate (LC 217)", "core": "Group Anagrams (LC 49); Top K Frequent Elements (LC 347)", "sd": "How the Internet Works (IP, DNS, Client-Server Request/Response)", "folder": "week-01/day-01" }, { "day": 2, "week": "Week 1", "pattern": "Two Pointers", "easy": "Valid Palindrome (LC 125)", "core": "3Sum (LC 15); Container With Most Water (LC 11)", "sd": "HTTP/HTTPS Basics, Methods, Status Codes & JSON APIs", "folder": "week-01/day-02" }, { "day": 3, "week": "Week 1", "pattern": "Sliding Window", "easy": "Best Time to Buy & Sell Stock (LC 121)", "core": "Longest Substring Without Repeating Characters (LC 3); Minimum Window Substring (LC 76)", "sd": "10,000 Users Hit Your API: Vertical vs. Horizontal Scaling", "folder": "week-01/day-03" }, { "day": 4, "week": "Week 1", "pattern": "Stacks", "easy": "Valid Parentheses (LC 20)", "core": "Daily Temperatures (LC 739); Largest Rectangle in Histogram (LC 84)", "sd": "Load Balancers & Reverse Proxies", "folder": "week-01/day-04" }, { "day": 5, "week": "Week 1", "pattern": "Linked Lists", "easy": "Reverse Linked List (LC 206)", "core": "LRU Cache (LC 146); Reverse Nodes in k-Group (LC 25)", "sd": "Clean Code & OOP Basics (Classes, Interfaces & SOLID)", "folder": "week-01/day-05" }, { "day": 6, "week": "Week 1", "pattern": "Queues & Design", "easy": "Implement Queue using Stacks (LC 232)", "core": "Task Scheduler (LC 621); LFU Cache (LC 460)", "sd": "First Baby LLD: Design a Parking Lot (Classes, Enums & Methods)", "folder": "week-01/day-06" }, { "day": 7, "week": "Week 1", "pattern": "Week 1 Review", "easy": "Two Sum (LC 1)", "core": "Re-solve 1 tricky Week 1 Medium/Hard timed (40 mins)", "sd": "Week 1 Recap: Client -> Load Balancer -> App Server -> DB diagram", "folder": "week-01/day-07" }, { "day": 8, "week": "Week 2", "pattern": "Binary Trees", "easy": "Invert Binary Tree (LC 226)", "core": "Binary Tree Level Order Traversal (LC 102); Serialize & Deserialize Binary Tree (LC 297)", "sd": "Databases 101: SQL vs. NoSQL & When to Pick Which", "folder": "week-02/day-08" }, { "day": 9, "week": "Week 2", "pattern": "BST & Paths", "easy": "Maximum Depth of Binary Tree (LC 104)", "core": "Lowest Common Ancestor of a BST (LC 235); Binary Tree Maximum Path Sum (LC 124)", "sd": "Databases 102: Why DBs Get Slow & How Indexes Work (B-Trees)", "folder": "week-02/day-09" }, { "day": 10, "week": "Week 2", "pattern": "Heaps / Priority Q", "easy": "Last Stone Weight (LC 1046)", "core": "Kth Largest Element in an Array (LC 215); Merge k Sorted Lists (LC 23)", "sd": "First Baby HLD: Design a URL Shortener (TinyURL & Base62)", "folder": "week-02/day-10" }, { "day": 11, "week": "Week 2", "pattern": "Graphs (BFS/DFS)", "easy": "Flood Fill (LC 733)", "core": "Number of Islands (LC 200); Rotting Oranges (LC 994); Word Ladder (LC 127)", "sd": "Caching 101: Why RAM Beats Disk, Redis & Cache-Aside Pattern", "folder": "week-02/day-11" }, { "day": 12, "week": "Week 2", "pattern": "Graphs (Topo Sort)", "easy": "Find if Path Exists in Graph (LC 1971)", "core": "Course Schedule (LC 207); Alien Dictionary (LC 269)", "sd": "Caching 102: Eviction (LRU/TTL) & Cache Stampede Mitigation", "folder": "week-02/day-12" }, { "day": 13, "week": "Week 2", "pattern": "Shortest Path", "easy": "Find Center of Star Graph (LC 1791)", "core": "Network Delay Time (LC 743); Swim in Rising Water (LC 778)", "sd": "Beginner LLD: Design a Rate Limiter (Fixed Window vs. Token Bucket)", "folder": "week-02/day-13" }, { "day": 14, "week": "Week 2", "pattern": "Week 2 Review", "easy": "Same Tree (LC 100)", "core": "Re-solve 1 Graph/Tree Medium/Hard timed (45 mins)", "sd": "Week 2 Recap: Explain URL Shortener + Redis Caching in 10 mins", "folder": "week-02/day-14" }, { "day": 15, "week": "Week 3", "pattern": "Binary Search", "easy": "Binary Search (LC 704)", "core": "Koko Eating Bananas (LC 875); Search in Rotated Sorted Array (LC 33); Median of Two Sorted Arrays (LC 4)", "sd": "Async 101: Sync vs. Async Processing & Message Queues", "folder": "week-03/day-15" }, { "day": 16, "week": "Week 3", "pattern": "1D DP", "easy": "Climbing Stairs (LC 70)", "core": "Coin Change (LC 322); House Robber (LC 198); Longest Increasing Subsequence (LC 300)", "sd": "Async 102: Message Brokers (RabbitMQ/Kafka), Consumers & Retries", "folder": "week-03/day-16" }, { "day": 17, "week": "Week 3", "pattern": "2D DP", "easy": "Min Cost Climbing Stairs (LC 746)", "core": "Unique Paths (LC 62); Longest Common Subsequence (LC 1143); Edit Distance (LC 72)", "sd": "Scaling Data: Read Replicas, Replication Lag & Sharding", "folder": "week-03/day-17" }, { "day": 18, "week": "Week 3", "pattern": "Partition DP", "easy": "Pascal's Triangle (LC 118)", "core": "Partition Equal Subset Sum (LC 416); Burst Balloons (LC 312)", "sd": "Beginner HLD: Notification / Webhook Pipeline (Queue + DLQ)", "folder": "week-03/day-18" }, { "day": 19, "week": "Week 3", "pattern": "Backtracking", "easy": "Binary Tree Paths (LC 257)", "core": "Subsets (LC 78); Combination Sum (LC 39); N-Queens (LC 51)", "sd": "Beginner HLD: Design Pastebin / Text Sharing (S3 vs. DB, TTL)", "folder": "week-03/day-19" }, { "day": 20, "week": "Week 3", "pattern": "Intervals & Greedy", "easy": "Assign Cookies (LC 455)", "core": "Merge Intervals (LC 56); Non-overlapping Intervals (LC 435)", "sd": "Beginner HLD: Design Instagram / News Feed (Fan-out on Write vs. Read)", "folder": "week-03/day-20" }, { "day": 21, "week": "Week 3", "pattern": "Week 3 Review", "easy": "First Bad Version (LC 278)", "core": "Re-solve 1 DP/Binary Search problem timed (45 mins)", "sd": "Week 3 Recap: 4-Step HLD Template Drill", "folder": "week-03/day-21" }, { "day": 22, "week": "Week 4", "pattern": "Tries & Prefixes", "easy": "Longest Common Prefix (LC 14)", "core": "Implement Trie (LC 208); Word Search II (LC 212)", "sd": "Beginner HLD: Design Search Autocomplete / Typeahead", "folder": "week-04/day-22" }, { "day": 23, "week": "Week 4", "pattern": "Mixed Set 1", "easy": "Move Zeroes (LC 283)", "core": "Subarray Sum Equals K (LC 560); Cheapest Flights Within K Stops (LC 787)", "sd": "Security Basics: Sessions vs. JWT, API Keys, HTTPS & Auth Flows", "folder": "week-04/day-23" }, { "day": 24, "week": "Week 4", "pattern": "Mixed Set 2", "easy": "Symmetric Tree (LC 101)", "core": "Validate Binary Search Tree (LC 98); Sliding Window Maximum (LC 239)", "sd": "Beginner HLD: Design a 1-on-1 Chat App (Polling vs. WebSockets)", "folder": "week-04/day-24" }, { "day": 25, "week": "Week 4", "pattern": "Mixed Set 3", "easy": "Single Number (LC 136)", "core": "Decode Ways (LC 91); Trapping Rain Water (LC 42)", "sd": "Production Basics: Logging, Monitoring, Health Checks & CI/CD", "folder": "week-04/day-25" }, { "day": 26, "week": "Week 4", "pattern": "Guided Mock 1", "easy": "Valid Anagram (LC 242)", "core": "45-min Timed Set: 1 Medium + 1 Hard", "sd": "Beginner HLD Mock: Ticket Booking System (Preventing Double Booking)", "folder": "week-04/day-26" }, { "day": 27, "week": "Week 4", "pattern": "Guided Mock 2", "easy": "Merge Two Sorted Lists (LC 21)", "core": "45-min Timed Set: 2 Mediums", "sd": "Beginner LLD+HLD Mock: Distributed Job / Task Scheduler", "folder": "week-04/day-27" }, { "day": 28, "week": "Week 4", "pattern": "Final Calibration", "easy": "Majority Element (LC 169)", "core": "Review personal bug/mistake log from Weeks 1\u20134", "sd": "Project Defense: Pitch FastAPI + MongoDB + Webhook/API Architecture", "folder": "week-04/day-28" }];
+
+      let activeSprintWeek = 'all';
+      let completedDaysMap = {}; // { dayNumber: { url, label, date } }
+
+      const sprintDaysList = document.getElementById('sprint-days-list');
+      const ghSyncStatus = document.getElementById('gh-sync-status');
+      const ghSyncDot = document.getElementById('gh-sync-dot');
+      const ghLastCommit = document.getElementById('gh-last-commit');
+      const ghCommitsFeed = document.getElementById('gh-commits-feed');
+      const ghRefreshBtn = document.getElementById('gh-refresh-btn');
+
+      function updateSprintMetrics(recentPushCount) {
+        const doneCount = Object.keys(completedDaysMap).length;
+        const pct = Math.round((doneCount / 28) * 100);
+        document.getElementById('kpi-days-done').textContent = `${doneCount} / 28`;
+        document.getElementById('kpi-completion-pct').textContent = `${pct}%`;
+        document.getElementById('kpi-dsa-count').textContent = String(doneCount * 3);
+        if (typeof recentPushCount === 'number') {
+          document.getElementById('kpi-commit-count').textContent = String(recentPushCount);
+        }
+        document.getElementById('sprint-progress-bar').style.width = `${pct}%`;
+      }
+
+      function renderSprintDays() {
+        if (!sprintDaysList) return;
+        const rows = activeSprintWeek === 'all'
+          ? SPRINT_CURRICULUM
+          : SPRINT_CURRICULUM.filter(d => d.week === activeSprintWeek);
+
+        sprintDaysList.innerHTML = rows.map(item => {
+          const proof = completedDaysMap[item.day];
+          const isDone = Boolean(proof);
+          const badgeCls = isDone
+            ? 'px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 font-mono text-[10px] font-semibold'
+            : 'px-2 py-0.5 rounded bg-surface text-muted border border-rule font-mono text-[10px]';
+
+          return `
+            <div class="p-4 sm:px-5 hover:bg-surface/40 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                  <span class="font-mono text-xs font-semibold text-accent">DAY ${String(item.day).padStart(2, '0')}</span>
+                  <span class="font-mono text-[11px] text-muted">· ${item.week} · ${item.pattern}</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  ${isDone
+              ? `<a href="${proof.url}" target="_blank" rel="noopener" class="font-mono text-[11px] text-accent hover:underline">${proof.label || 'View Proof'} ↗</a>`
+              : `<span class="font-mono text-[10px] text-muted">${item.folder}/</span>`
+            }
+                  <span class="${badgeCls}">${isDone ? '✓ VERIFIED' : 'PENDING'}</span>
+                </div>
+              </div>
+              <div class="mt-2.5 grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
+                <div class="p-2.5 rounded bg-surface/70 border border-rule">
+                  <span class="font-mono text-[10px] uppercase text-muted block">DSA (Easy + Core)</span>
+                  <span class="text-emerald-700 dark:text-emerald-400 font-medium block mt-0.5">Warm-up: ${item.easy}</span>
+                  <span class="text-ink block mt-0.5">Core: ${item.core}</span>
+                </div>
+                <div class="p-2.5 rounded bg-surface/70 border border-rule">
+                  <span class="font-mono text-[10px] uppercase text-muted block">System Design From Scratch</span>
+                  <span class="text-ink block mt-0.5">${item.sd}</span>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      async function syncGitHubProgress(forceRefresh = false) {
+        const REPO_OWNER = 'rishikroyal';
+        const REPO_NAME = 'progress';
+        const CACHE_KEY = 'rishik_progress_gh_cache_v1';
+        const CACHE_TTL = 5 * 60 * 1000; // 5 minutes
+
+        if (!forceRefresh) {
+          try {
+            const cachedRaw = sessionStorage.getItem(CACHE_KEY);
+            if (cachedRaw) {
+              const cached = JSON.parse(cachedRaw);
+              if (Date.now() - cached.timestamp < CACHE_TTL) {
+                applyGitHubData(cached.commits, cached.treeItems, cached.progressJson);
+                return;
+              }
+            }
+          } catch (e) { }
+        }
+
+        if (ghSyncStatus) ghSyncStatus.textContent = 'Fetching live data from github.com/rishikroyal/progress...';
+
+        try {
+          const [commitsRes, treeRes, jsonRes] = await Promise.allSettled([
+            fetch(`https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/commits?per_page=10`),
+            fetch(`https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/main?recursive=1`),
+            fetch(`https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/progress.json?t=${Date.now()}`)
+          ]);
+
+          const commits = commitsRes.status === 'fulfilled' && commitsRes.value.ok ? await commitsRes.value.json() : [];
+          const treeData = treeRes.status === 'fulfilled' && treeRes.value.ok ? await treeRes.value.json() : { tree: [] };
+          const progressJson = jsonRes.status === 'fulfilled' && jsonRes.value.ok ? await jsonRes.value.json() : null;
+
+          try {
+            sessionStorage.setItem(CACHE_KEY, JSON.stringify({
+              timestamp: Date.now(),
+              commits,
+              treeItems: treeData.tree || [],
+              progressJson
+            }));
+          } catch (e) { }
+
+          applyGitHubData(commits, treeData.tree || [], progressJson);
+        } catch (err) {
+          if (ghSyncStatus) ghSyncStatus.textContent = 'GitHub API offline or repo private — showing curriculum';
+          if (ghSyncDot) ghSyncDot.className = 'w-2 h-2 rounded-full bg-amber-500';
+          renderSprintDays();
         }
       }
 
-      if (simOkBtn && simFailBtn) {
-        let evtCounter = 8842;
-        simOkBtn.addEventListener('click', () => {
-          evtCounter += 1;
-          appendPingbixLog(`<span class="text-emerald-400">[OK]</span> POST /webhooks/dispatch · event_id=evt_${evtCounter} · 200 OK`);
+      function applyGitHubData(commits, treeItems, progressJson) {
+        completedDaysMap = {};
+
+        // 1. Auto-detect any files pushed under `week-XX/day-YY/` in the Git tree
+        (treeItems || []).forEach(node => {
+          const match = node.path && node.path.match(/day[-_]?0?([1-9]|[12][0-9])(?:\/|$)/i);
+          if (match) {
+            const dayNum = parseInt(match[1], 10);
+            if (dayNum >= 1 && dayNum <= 28 && !completedDaysMap[dayNum]) {
+              const folderPath = node.path.split('/').slice(0, 2).join('/');
+              completedDaysMap[dayNum] = {
+                url: `https://github.com/rishikroyal/progress/tree/main/${folderPath}`,
+                label: 'Code & Notes'
+              };
+            }
+          }
         });
-        simFailBtn.addEventListener('click', () => {
-          evtCounter += 1;
-          const id = evtCounter;
-          appendPingbixLog(`<span class="text-amber-400">[503]</span> Downstream timeout on evt_${id} · scheduling backoff retry...`);
-          setTimeout(() => {
-            appendPingbixLog(`<span class="text-blue-400">[RETRY]</span> Idempotent replay evt_${id} succeeded · 200 OK`);
-          }, 650);
+
+        // 2. Also detect "Day X" or "day-0X" in recent commit messages
+        (commits || []).forEach(c => {
+          const msg = (c.commit && c.commit.message) || '';
+          const match = msg.match(/day[-_\s]?0?([1-9]|[12][0-9])\b/i);
+          if (match) {
+            const dayNum = parseInt(match[1], 10);
+            if (dayNum >= 1 && dayNum <= 28 && !completedDaysMap[dayNum]) {
+              completedDaysMap[dayNum] = {
+                url: c.html_url,
+                label: `Commit ${c.sha.slice(0, 7)}`
+              };
+            }
+          }
         });
+
+        // 3. Merge structured `progress.json` overrides if present in repo
+        if (progressJson && Array.isArray(progressJson.days)) {
+          progressJson.days.forEach(entry => {
+            if (entry.completed && entry.day >= 1 && entry.day <= 28) {
+              completedDaysMap[entry.day] = {
+                url: entry.proof_url || `https://github.com/rishikroyal/progress/tree/main/week-0${Math.ceil(entry.day / 7)}/day-${String(entry.day).padStart(2, '0')}`,
+                label: entry.notes ? entry.notes.slice(0, 24) : 'Verified Proof'
+              };
+            }
+          });
+        }
+
+        // Update Status Header
+        if (commits && commits.length > 0) {
+          const latestDate = new Date(commits[0].commit.author.date).toLocaleDateString('en-IN', {
+            day: '2-digit', month: 'short', year: 'numeric'
+          });
+          if (ghSyncStatus) ghSyncStatus.textContent = 'LIVE SYNC · github.com/rishikroyal/progress';
+          if (ghSyncDot) ghSyncDot.className = 'w-2 h-2 rounded-full bg-emerald-600 status-pulse';
+          if (ghLastCommit) ghLastCommit.textContent = `Last push: ${latestDate}`;
+
+          if (ghCommitsFeed) {
+            ghCommitsFeed.innerHTML = commits.slice(0, 4).map(c => {
+              const sha = c.sha.slice(0, 7);
+              const firstLine = c.commit.message.split('\n')[0];
+              const dateStr = new Date(c.commit.author.date).toLocaleDateString('en-IN', { day: '2-digit', month: 'short' });
+              return `
+                <div class="flex items-center justify-between gap-3 py-1 border-b border-rule/60 last:border-0">
+                  <div class="flex items-center gap-2 truncate">
+                    <a href="${c.html_url}" target="_blank" rel="noopener" class="text-accent hover:underline shrink-0">${sha}</a>
+                    <span class="text-ink truncate">${firstLine}</span>
+                  </div>
+                  <span class="text-muted text-[11px] shrink-0">${dateStr}</span>
+                </div>
+              `;
+            }).join('');
+          }
+        } else {
+          if (ghSyncStatus) ghSyncStatus.textContent = 'READY · Waiting for Day 01 push to rishikroyal/progress';
+          if (ghSyncDot) ghSyncDot.className = 'w-2 h-2 rounded-full bg-blue-500';
+          if (ghLastCommit) ghLastCommit.textContent = '0 commits yet';
+          if (ghCommitsFeed) {
+            ghCommitsFeed.innerHTML = `<div class="text-body">Push a folder like <code class="text-accent">week-01/day-01/</code> or commit <code class="text-accent">"Day 1: Arrays & DNS"</code> to <a href="https://github.com/rishikroyal/progress" target="_blank" rel="noopener" class="underline text-accent">rishikroyal/progress</a> to see it appear here automatically.</div>`;
+          }
+        }
+
+        updateSprintMetrics(commits ? commits.length : 0);
+        renderSprintDays();
       }
 
-      // ==========================================
-      // 6. INTERACTIVE SKILLS MATRIX
-      // ==========================================
-      const skillsMatrix = document.getElementById('skills-matrix');
+      document.querySelectorAll('.sprint-week-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeSprintWeek = btn.dataset.sprintWeek;
+          document.querySelectorAll('.sprint-week-btn').forEach(b => {
+            const active = b.dataset.sprintWeek === activeSprintWeek;
+            b.className = active
+              ? 'sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-ink text-white transition-colors cursor-pointer'
+              : 'sprint-week-btn text-left px-3 py-1.5 rounded-md font-mono text-xs font-medium bg-card text-body border border-rule hover:border-ink hover:text-ink transition-colors cursor-pointer';
+          });
+          renderSprintDays();
+        });
+      });
 
+      if (ghRefreshBtn) {
+        ghRefreshBtn.addEventListener('click', () => syncGitHubProgress(true));
+      }
+
+      // Skills Matrix
+      const skillsMatrix = document.getElementById('skills-matrix');
       function renderSkillsMatrix() {
-        skillsMatrix.innerHTML = SKILLS_DATA.map(
-          group => `
+        skillsMatrix.innerHTML = SKILLS_DATA.map(group => `
           <div class="p-5 sm:px-6 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-baseline">
             <div class="sm:col-span-3 font-semibold text-sm text-ink">${group.category}</div>
             <div class="sm:col-span-9 flex flex-wrap gap-2">
-              ${group.items
-              .map(skill => {
-                const isSelected = activeSkill && activeSkill.toLowerCase() === skill.toLowerCase();
-                const cls = isSelected
-                  ? 'px-3 py-1 rounded-md bg-ink text-white font-mono text-xs font-medium transition-colors cursor-pointer'
-                  : 'px-3 py-1 rounded-md bg-surface hover:bg-accentTint hover:text-accent border border-rule hover:border-blue-200 font-mono text-xs text-body transition-colors cursor-pointer';
-                return `<button type="button" data-matrix-skill="${skill}" class="${cls}">${skill}</button>`;
-              })
-              .join('')}
+              ${group.items.map(skill => {
+          const isSelected = activeSkill && activeSkill.toLowerCase() === skill.toLowerCase();
+          const cls = isSelected
+            ? 'px-3 py-1 rounded-md bg-ink text-white font-mono text-xs font-medium transition-colors cursor-pointer'
+            : 'px-3 py-1 rounded-md bg-surface hover:bg-accentTint hover:text-accent border border-rule hover:border-blue-200 font-mono text-xs text-body transition-colors cursor-pointer';
+          return `<button type="button" data-matrix-skill="${skill}" class="${cls}">${skill}</button>`;
+        }).join('')}
             </div>
           </div>
-        `
-        ).join('');
-
-        skillsMatrix.querySelectorAll('[data-matrix-skill]').forEach(btn => {
-          btn.addEventListener('click', () => setSkillFilter(btn.dataset.matrixSkill));
-        });
+        `).join('');
+        skillsMatrix.querySelectorAll('[data-matrix-skill]').forEach(btn => btn.addEventListener('click', () => setSkillFilter(btn.dataset.matrixSkill)));
       }
 
-      // ==========================================
-      // 7. ARCHITECTURE & SCHEMA INSPECTOR DRAWER
-      // ==========================================
-      const inspectorModal = document.getElementById('inspector-modal');
-      const inspectorBackdrop = document.getElementById('inspector-backdrop');
-      const inspectorPanel = document.getElementById('inspector-panel');
-      const inspectorTitle = document.getElementById('inspector-title');
-      const inspectorTag = document.getElementById('inspector-tag');
-      const inspectorBody = document.getElementById('inspector-body');
-      const inspectorClose = document.getElementById('inspector-close');
+      // Inspector Drawer
+      const inspectorModal = document.getElementById('inspector-modal'), inspectorBackdrop = document.getElementById('inspector-backdrop'), inspectorPanel = document.getElementById('inspector-panel'), inspectorTitle = document.getElementById('inspector-title'), inspectorTag = document.getElementById('inspector-tag'), inspectorBody = document.getElementById('inspector-body'), inspectorClose = document.getElementById('inspector-close');
 
       function openInspector(projectId) {
         const project = PROJECTS.find(p => p.id === projectId);
         if (!project) return;
-
         inspectorTag.textContent = `${project.code} · SYSTEM ARCHITECTURE & SCHEMA`;
         inspectorTitle.textContent = project.title;
 
         let interactiveSandboxHtml = '';
-
         if (project.sandboxType === 'dataguard') {
-          interactiveSandboxHtml = `
-            <div class="p-4 rounded-lg bg-surface border border-rule space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="font-mono text-xs font-semibold text-ink uppercase">PII &amp; Secret Detection Schema</span>
-                <span class="font-mono text-[11px] text-accent">Sample Input / Output</span>
-              </div>
-              <textarea id="dg-sample-input" rows="3"
-                class="w-full p-2.5 rounded border border-rule bg-card font-mono text-xs text-ink focus:outline-none focus:border-accent">Contact: Priya Nair (priya.nair@finbank.in), PAN: ABCDE1234F, AWS_KEY: AKIAIOSFODNN7EXAMPLE</textarea>
-              <div class="flex items-center justify-between gap-2">
-                <button type="button" id="dg-scan-btn"
-                  class="px-3.5 py-1.5 rounded bg-ink hover:bg-zinc-800 text-white font-mono text-xs font-medium cursor-pointer">
-                  Inspect Classification Output
-                </button>
-                <span class="font-mono text-[11px] text-muted">DPDP · GDPR · PCI-DSS</span>
-              </div>
-              <div id="dg-scan-output" class="terminal-box p-3 rounded bg-zinc-950 text-zinc-100 font-mono text-xs space-y-1.5">
-                <div class="text-emerald-400">✓ Classification Schema Ready (3 Sensitive Entities):</div>
-                <div>• <span class="text-amber-300">EMAIL</span>: priya.nair@finbank.in → <em>GDPR Art. 4 PII</em></div>
-                <div>• <span class="text-amber-300">GOV_ID (PAN)</span>: ABCDE1234F → <em>High Risk Financial ID</em></div>
-                <div>• <span class="text-rose-400">SECRET_KEY</span>: AKIAIOSFODNN7EXAMPLE → <em>Critical Credential Exposure</em></div>
-              </div>
-            </div>
-          `;
+          interactiveSandboxHtml = `<div class="p-4 rounded-lg bg-surface border border-rule space-y-3"><div class="flex items-center justify-between"><span class="font-mono text-xs font-semibold text-ink uppercase">PII &amp; Secret Detection Schema</span><span class="font-mono text-[11px] text-accent">Sample Input / Output</span></div><textarea id="dg-sample-input" rows="3" class="w-full p-2.5 rounded border border-rule bg-card font-mono text-xs text-ink focus:outline-none focus:border-accent">Contact: Priya Nair (priya.nair@finbank.in), PAN: ABCDE1234F, AWS_KEY: AKIAIOSFODNN7EXAMPLE</textarea><div class="flex items-center justify-between gap-2"><button type="button" id="dg-scan-btn" class="px-3.5 py-1.5 rounded bg-ink hover:bg-zinc-800 text-white font-mono text-xs font-medium cursor-pointer">Inspect Classification Output</button><span class="font-mono text-[11px] text-muted">DPDP · GDPR · PCI-DSS</span></div><div id="dg-scan-output" class="terminal-box p-3 rounded bg-zinc-950 text-zinc-100 font-mono text-xs space-y-1.5"><div class="text-emerald-400">✓ Classification Schema Ready (3 Sensitive Entities):</div><div>• <span class="text-amber-300">EMAIL</span>: priya.nair@finbank.in → <em>GDPR Art. 4 PII</em></div><div>• <span class="text-amber-300">GOV_ID (PAN)</span>: ABCDE1234F → <em>High Risk Financial ID</em></div><div>• <span class="text-rose-400">SECRET_KEY</span>: AKIAIOSFODNN7EXAMPLE → <em>Critical Credential Exposure</em></div></div></div>`;
         } else if (project.sandboxType === 'synapse') {
-          interactiveSandboxHtml = `
-            <div class="p-4 rounded-lg bg-surface border border-rule space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="font-mono text-xs font-semibold text-ink uppercase">Webhook Payload &amp; Scoring Contract</span>
-                <span class="font-mono text-[11px] text-accent">FastAPI + MongoDB</span>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                <button type="button" data-syn-event="inquiry"
-                  class="syn-btn p-2 rounded border border-rule bg-card hover:border-accent text-left font-mono text-xs cursor-pointer">
-                  "Pricing for enterprise?"
-                </button>
-                <button type="button" data-syn-event="spam"
-                  class="syn-btn p-2 rounded border border-rule bg-card hover:border-accent text-left font-mono text-xs cursor-pointer">
-                  "Win free crypto link!!"
-                </button>
-                <button type="button" data-syn-event="support"
-                  class="syn-btn p-2 rounded border border-rule bg-card hover:border-accent text-left font-mono text-xs cursor-pointer">
-                  "Need help syncing account"
-                </button>
-              </div>
-              <pre id="syn-output" class="terminal-box p-3 rounded bg-zinc-950 text-zinc-100 font-mono text-xs overflow-x-auto">{
-  "event": "instagram.comment.created",
-  "moderation": "SAFE",
-  "lead_score": 92,
-  "action": "TRIGGER_DM_WORKFLOW & PERSIST_MONGODB"
-}</pre>
-            </div>
-          `;
+          interactiveSandboxHtml = `<div class="p-4 rounded-lg bg-surface border border-rule space-y-3"><div class="flex items-center justify-between"><span class="font-mono text-xs font-semibold text-ink uppercase">Webhook Payload &amp; Scoring Contract</span><span class="font-mono text-[11px] text-accent">FastAPI + MongoDB</span></div><div class="grid grid-cols-1 sm:grid-cols-3 gap-2"><button type="button" data-syn-event="inquiry" class="syn-btn p-2 rounded border border-rule bg-card hover:border-accent text-left font-mono text-xs cursor-pointer">"Pricing for enterprise?"</button><button type="button" data-syn-event="spam" class="syn-btn p-2 rounded border border-rule bg-card hover:border-accent text-left font-mono text-xs cursor-pointer">"Win free crypto link!!"</button><button type="button" data-syn-event="support" class="syn-btn p-2 rounded border border-rule bg-card hover:border-accent text-left font-mono text-xs cursor-pointer">"Need help syncing account"</button></div><pre id="syn-output" class="terminal-box p-3 rounded bg-zinc-950 text-zinc-100 font-mono text-xs overflow-x-auto">{\n  "event": "instagram.comment.created",\n  "moderation": "SAFE",\n  "lead_score": 92,\n  "action": "TRIGGER_DM_WORKFLOW & PERSIST_MONGODB"\n}</pre></div>`;
         } else if (project.sandboxType === 'csv') {
-          interactiveSandboxHtml = `
-            <div class="p-4 rounded-lg bg-surface border border-rule space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="font-mono text-xs font-semibold text-ink uppercase">Dynamic Schema Mapping Contract</span>
-                <span class="font-mono text-[11px] text-accent">FastAPI + Next.js</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2 font-mono text-xs">
-                <div class="p-2.5 rounded bg-card border border-rule">
-                  <div class="text-muted text-[10px] mb-1">RAW CSV HEADERS</div>
-                  <div>Cust_Full_Name</div>
-                  <div>Email_Primary_01</div>
-                  <div>Company_Org</div>
-                </div>
-                <div class="p-2.5 rounded bg-accentTint border border-blue-200 text-accent">
-                  <div class="text-blue-500 text-[10px] mb-1">MAPPED CRM SCHEMA</div>
-                  <div>→ contact.full_name</div>
-                  <div>→ contact.email</div>
-                  <div>→ account.organization</div>
-                </div>
-              </div>
-            </div>
-          `;
+          interactiveSandboxHtml = `<div class="p-4 rounded-lg bg-surface border border-rule space-y-3"><div class="flex items-center justify-between"><span class="font-mono text-xs font-semibold text-ink uppercase">Dynamic Schema Mapping Contract</span><span class="font-mono text-[11px] text-accent">FastAPI + Next.js</span></div><div class="grid grid-cols-2 gap-2 font-mono text-xs"><div class="p-2.5 rounded bg-card border border-rule"><div class="text-muted text-[10px] mb-1">RAW CSV HEADERS</div><div>Cust_Full_Name</div><div>Email_Primary_01</div><div>Company_Org</div></div><div class="p-2.5 rounded bg-accentTint border border-blue-200 text-accent"><div class="text-blue-500 text-[10px] mb-1">MAPPED CRM SCHEMA</div><div>→ contact.full_name</div><div>→ contact.email</div><div>→ account.organization</div></div></div></div>`;
         } else {
-          interactiveSandboxHtml = `
-            <div class="p-4 rounded-lg bg-surface border border-rule">
-              <span class="font-mono text-xs font-semibold text-ink uppercase block mb-2">Deployment &amp; Runtime Specification</span>
-              <pre class="terminal-box p-3 rounded bg-zinc-950 text-zinc-200 font-mono text-xs overflow-x-auto">Service: ${project.title}
-Stack: ${project.stack.join(' · ')}
-Architecture: Modular Python pipeline with typed interfaces</pre>
-            </div>
-          `;
+          interactiveSandboxHtml = `<div class="p-4 rounded-lg bg-surface border border-rule"><span class="font-mono text-xs font-semibold text-ink uppercase block mb-2">Deployment &amp; Runtime Specification</span><pre class="terminal-box p-3 rounded bg-zinc-950 text-zinc-200 font-mono text-xs overflow-x-auto">Service: ${project.title}\nStack: ${project.stack.join(' · ')}\nArchitecture: Modular Python pipeline with typed interfaces</pre></div>`;
         }
 
         inspectorBody.innerHTML = `
-          <div>
-            <p class="text-base text-body leading-relaxed">${project.description}</p>
-            <div class="mt-4 flex flex-wrap items-center gap-2">
-              ${project.stack.map(t => `<span class="px-2.5 py-1 rounded bg-surface border border-rule font-mono text-xs text-ink">${t}</span>`).join('')}
-            </div>
-          </div>
-
-          ${project.hasEmbeddedMermaid
-            ? `<div id="inspector-dg-wrapper" class="rounded-lg border border-rule bg-paper overflow-hidden">
-                  <div class="px-4 py-2.5 bg-surface hairline-b flex flex-wrap items-center justify-between gap-2">
-                    <div class="flex items-center gap-2">
-                      <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
-                      <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink">Full Codebase Architecture Diagram</span>
-                    </div>
-                    <div class="flex items-center gap-2 font-mono text-[10px] text-muted">
-                      <span class="hidden sm:inline">Click node for repo file ↗</span>
-                      <div class="inline-flex rounded border border-rule bg-card overflow-hidden" role="group" aria-label="Diagram zoom controls">
-                        <button type="button" data-dg-view-mode="fit" class="px-2 py-0.5 bg-ink text-white font-semibold cursor-pointer" title="Fit entire diagram to drawer">Fit</button>
-                        <button type="button" data-dg-view-mode="100" class="px-2 py-0.5 text-ink hover:bg-surface border-x border-rule cursor-pointer" title="100% scale">100%</button>
-                        <button type="button" data-dg-view-mode="125" class="px-2 py-0.5 text-ink hover:bg-surface cursor-pointer" title="125% scale">125%</button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="mermaid-scroll-viewport p-3 sm:p-4 overflow-auto max-h-[640px]">
-                    <div id="inspector-dg-mermaid" data-dg-mermaid-target="inspector" data-view-mode="fit" class="mermaid-diagram-wrap is-fit">
-                      <div class="font-mono text-xs text-muted py-6 text-center">Rendering codebase flowchart...</div>
-                    </div>
-                  </div>
-                </div>`
-            : ''
-          }
-
-          <div class="space-y-3">
-            <h4 class="font-mono text-xs uppercase tracking-wider text-muted">Execution Pipeline</h4>
-            <div class="space-y-2.5">
-              ${project.pipeline
-            .map(
-              stage => `
-                <div class="p-3.5 rounded-md border border-rule bg-paper flex items-start gap-3.5">
-                  <span class="px-2 py-0.5 rounded bg-accentTint text-accent border border-blue-200/70 font-mono text-[11px] font-semibold shrink-0 mt-0.5">${stage.step}</span>
-                  <p class="text-sm text-body leading-relaxed">${stage.detail}</p>
-                </div>
-              `
-            )
-            .join('')}
-            </div>
-          </div>
-
+          <div><p class="text-base text-body leading-relaxed">${project.description}</p><div class="mt-4 flex flex-wrap items-center gap-2">${project.stack.map(t => `<span class="px-2.5 py-1 rounded bg-surface border border-rule font-mono text-xs text-ink">${t}</span>`).join('')}</div></div>
+          ${project.hasEmbeddedMermaid ? `<div id="inspector-dg-wrapper" class="rounded-lg border border-rule bg-paper overflow-hidden"><div class="px-4 py-2.5 bg-surface hairline-b flex flex-wrap items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span><span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink">Full Codebase Architecture Diagram</span></div><div class="flex items-center gap-2 font-mono text-[10px] text-muted"><span class="hidden sm:inline">Click node for repo file ↗</span><div class="inline-flex rounded border border-rule bg-card overflow-hidden" role="group"><button type="button" data-dg-view-mode="fit" class="px-2 py-0.5 bg-ink text-white font-semibold cursor-pointer">Fit</button><button type="button" data-dg-view-mode="100" class="px-2 py-0.5 text-ink hover:bg-surface border-x border-rule cursor-pointer">100%</button><button type="button" data-dg-view-mode="125" class="px-2 py-0.5 text-ink hover:bg-surface cursor-pointer">125%</button></div></div></div><div class="mermaid-scroll-viewport p-3 sm:p-4 overflow-auto max-h-[640px]"><div id="inspector-dg-mermaid" data-dg-mermaid-target="inspector" data-view-mode="fit" class="mermaid-diagram-wrap is-fit"><div class="font-mono text-xs text-muted py-6 text-center">Rendering codebase flowchart...</div></div></div></div>` : ''}
+          <div class="space-y-3"><h4 class="font-mono text-xs uppercase tracking-wider text-muted">Execution Pipeline</h4><div class="space-y-2.5">${project.pipeline.map(stage => `<div class="p-3.5 rounded-md border border-rule bg-paper flex items-start gap-3.5"><span class="px-2 py-0.5 rounded bg-accentTint text-accent border border-blue-200/70 font-mono text-[11px] font-semibold shrink-0 mt-0.5">${stage.step}</span><p class="text-sm text-body leading-relaxed">${stage.detail}</p></div>`).join('')}</div></div>
           ${interactiveSandboxHtml}
-
-          <div class="pt-4 hairline-t flex flex-wrap items-center justify-between gap-3">
-            ${project.repoUrl
-            ? `<a href="${project.repoUrl}" target="_blank" rel="noopener"
-                    class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-ink hover:bg-zinc-800 text-white font-mono text-xs font-medium transition-colors">
-                    <span>Open ${project.repoLabel} on GitHub</span>
-                    <span>↗</span>
-                  </a>`
-            : `<span class="font-mono text-xs text-muted">Internal / Private Repository</span>`
-          }
-          </div>
+          <div class="pt-4 hairline-t flex flex-wrap items-center justify-between gap-3">${project.repoUrl ? `<a href="${project.repoUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-ink hover:bg-zinc-800 text-white font-mono text-xs font-medium transition-colors"><span>Open ${project.repoLabel} on GitHub</span><span>↗</span></a>` : `<span class="font-mono text-xs text-muted">Internal / Private Repository</span>`}</div>
         `;
 
         if (project.hasEmbeddedMermaid) {
-          const inspectorWrapperEl = document.getElementById('inspector-dg-wrapper');
-          const inspectorMermaidEl = document.getElementById('inspector-dg-mermaid');
-          setupDiagramToolbar(inspectorWrapperEl);
-          renderDataGuardMermaidInto(inspectorMermaidEl);
+          setupDiagramToolbar(document.getElementById('inspector-dg-wrapper'));
+          renderDataGuardMermaidInto(document.getElementById('inspector-dg-mermaid'));
         }
-
         if (project.sandboxType === 'dataguard') {
-          const scanBtn = document.getElementById('dg-scan-btn');
-          const scanInput = document.getElementById('dg-sample-input');
-          const scanOut = document.getElementById('dg-scan-output');
-          scanBtn.addEventListener('click', () => {
-            const text = scanInput.value;
+          document.getElementById('dg-scan-btn').addEventListener('click', () => {
+            const text = document.getElementById('dg-sample-input').value;
             const findings = [];
             const emailMatch = text.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g);
             const panMatch = text.match(/[A-Z]{5}[0-9]{4}[A-Z]{1}/g);
             const keyMatch = text.match(/(AKIA[0-9A-Z]{16}|sk_[a-zA-Z0-9_]+)/g);
-
             if (emailMatch) findings.push(`• <span class="text-amber-300">EMAIL</span>: ${emailMatch.join(', ')} → <em>GDPR Art. 4 PII</em>`);
             if (panMatch) findings.push(`• <span class="text-amber-300">GOV_ID (PAN)</span>: ${panMatch.join(', ')} → <em>High Risk Financial ID</em>`);
             if (keyMatch) findings.push(`• <span class="text-rose-400">SECRET_KEY</span>: ${keyMatch.join(', ')} → <em>Critical Credential Exposure</em>`);
-
-            scanOut.innerHTML = findings.length
+            document.getElementById('dg-scan-output').innerHTML = findings.length
               ? `<div class="text-emerald-400">✓ Classified ${findings.length} Sensitive Finding(s):</div>` + findings.map(f => `<div>${f}</div>`).join('')
               : `<div class="text-zinc-300">✓ No high-risk PII, government IDs, or API secrets matched in sample.</div>`;
           });
         }
-
         if (project.sandboxType === 'synapse') {
-          const synOut = document.getElementById('syn-output');
           const synPayloads = {
             inquiry: { event: 'instagram.comment.created', moderation: 'SAFE', lead_score: 92, action: 'TRIGGER_DM_WORKFLOW & PERSIST_MONGODB' },
             spam: { event: 'instagram.comment.created', moderation: 'FLAGGED_SPAM', lead_score: 4, action: 'AUTO_HIDE_COMMENT' },
             support: { event: 'instagram.dm.received', moderation: 'SAFE', lead_score: 76, action: 'ROUTE_TO_SUPPORT_QUEUE' }
           };
-          inspectorBody.querySelectorAll('.syn-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-              synOut.textContent = JSON.stringify(synPayloads[btn.dataset.synEvent], null, 2);
-            });
-          });
+          inspectorBody.querySelectorAll('.syn-btn').forEach(btn => btn.addEventListener('click', () => { document.getElementById('syn-output').textContent = JSON.stringify(synPayloads[btn.dataset.synEvent], null, 2); }));
         }
 
         inspectorModal.classList.remove('hidden');
-        requestAnimationFrame(() => {
-          inspectorBackdrop.classList.remove('opacity-0');
-          inspectorPanel.classList.remove('translate-x-full');
-        });
+        requestAnimationFrame(() => { inspectorBackdrop.classList.remove('opacity-0'); inspectorPanel.classList.remove('translate-x-full'); });
       }
 
       function closeInspector() {
         inspectorBackdrop.classList.add('opacity-0');
         inspectorPanel.classList.add('translate-x-full');
-        setTimeout(() => {
-          inspectorModal.classList.add('hidden');
-        }, 260);
+        setTimeout(() => inspectorModal.classList.add('hidden'), 260);
       }
 
-      if (inspectorClose && inspectorBackdrop) {
-        inspectorClose.addEventListener('click', closeInspector);
-        inspectorBackdrop.addEventListener('click', closeInspector);
-      }
+      if (inspectorClose && inspectorBackdrop) { inspectorClose.addEventListener('click', closeInspector); inspectorBackdrop.addEventListener('click', closeInspector); }
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && inspectorModal && !inspectorModal.classList.contains('hidden')) closeInspector(); });
 
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape' && inspectorModal && !inspectorModal.classList.contains('hidden')) {
-          closeInspector();
-        }
-      });
-
-      // ==========================================
-      // 8. COPY EMAIL WITH FALLBACK & TOAST
-      // ==========================================
-      const copyEmailBtn = document.getElementById('copy-email-btn');
-      const toast = document.getElementById('toast');
-
-      function showToast(msg) {
-        if (!toast) return;
-        toast.textContent = msg;
-        toast.classList.remove('opacity-0');
-        setTimeout(() => toast.classList.add('opacity-0'), 2200);
-      }
-
+      // Copy Email
+      const copyEmailBtn = document.getElementById('copy-email-btn'), toast = document.getElementById('toast');
+      function showToast(msg) { if (!toast) return; toast.textContent = msg; toast.classList.remove('opacity-0'); setTimeout(() => toast.classList.add('opacity-0'), 2200); }
       if (copyEmailBtn) {
         copyEmailBtn.addEventListener('click', () => {
-          const email = 'rishikroyalupparapalli@gmail.com';
           const tempInput = document.createElement('input');
-          tempInput.value = email;
-          document.body.appendChild(tempInput);
-          tempInput.select();
-          try {
-            document.execCommand('copy');
-            showToast('Copied rishikroyalupparapalli@gmail.com');
-          } catch (err) {
-            showToast('Email: rishikroyalupparapalli@gmail.com');
-          }
+          tempInput.value = 'rishikroyalupparapalli@gmail.com';
+          document.body.appendChild(tempInput); tempInput.select();
+          try { document.execCommand('copy'); showToast('Copied rishikroyalupparapalli@gmail.com'); } catch (err) { showToast('Email: rishikroyalupparapalli@gmail.com'); }
           document.body.removeChild(tempInput);
         });
       }
 
-      // ==========================================
-      // 9. SCROLL PROGRESS & ACTIVE SECTION PILLS
-      // ==========================================
+      // Scroll Progress & Active Section Pills
       const scrollProgress = document.getElementById('scroll-progress');
       const navPills = document.querySelectorAll('.nav-pill');
-      const trackedSections = ['work', 'experience', 'skills', 'about', 'contact']
-        .map(id => document.getElementById(id))
-        .filter(Boolean);
+      const trackedSections = ['work', 'experience', 'progress-log', 'skills', 'about', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
 
-      window.addEventListener(
-        'scroll',
-        () => {
-          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-          const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
-          if (scrollProgress) scrollProgress.style.width = `${pct}%`;
-
-          let currentId = '';
-          trackedSections.forEach(sec => {
-            if (window.scrollY >= sec.offsetTop - 160) {
-              currentId = sec.id;
-            }
-          });
-          navPills.forEach(pill => {
-            const isCurrent = pill.dataset.nav === currentId;
-            pill.classList.toggle('bg-surface', isCurrent);
-            pill.classList.toggle('text-ink', isCurrent);
-            pill.classList.toggle('font-semibold', isCurrent);
-          });
-        },
-        { passive: true }
-      );
+      window.addEventListener('scroll', () => {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+        if (scrollProgress) scrollProgress.style.width = `${pct}%`;
+        let currentId = '';
+        trackedSections.forEach(sec => { if (window.scrollY >= sec.offsetTop - 160) currentId = sec.id; });
+        navPills.forEach(pill => {
+          const isCurrent = pill.dataset.nav === currentId;
+          pill.classList.toggle('bg-surface', isCurrent);
+          pill.classList.toggle('text-ink', isCurrent);
+          pill.classList.toggle('font-semibold', isCurrent);
+        });
+      }, { passive: true });
 
       // Initial Render
       renderProjects();
       renderSkillsMatrix();
+      renderSprintDays();
+      syncGitHubProgress();
     })();
   </script>
 </body>
 
 </html>
+Processed an
